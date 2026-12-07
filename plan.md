@@ -8,11 +8,13 @@ AWS Certified Generative AI Developer - Professional / Prepared for Tien
 
 This is a revision plan for someone who already understands AWS architecture, embeddings, RAG, agents and evaluation. AWS targets candidates with at least two years building production applications on AWS or open-source technologies, general AI/ML or data engineering experience, and one year implementing GenAI solutions; these are recommended experience levels, not certification prerequisites.
 
-The 50 hours include selected reading, small labs, the pretest, two full mocks and review. They do not cover the entire Skill Builder path or learning AWS from scratch. Prepare lab access before starting; allow extra time for setup problems, approved exam-time extensions and unresolved gaps. Use your diagnostic to redistribute time or extend the plan. Study customization choices and deployment; training a foundation model from scratch and advanced ML are outside the exam's stated job-task scope.
+The 50 hours include selected reading, small labs, the pretest, two full mocks and review. They do not cover the entire Skill Builder path or learning AWS from scratch. Prepare lab access before starting; allow extra time for setup problems, approved exam-time extensions and unresolved gaps. Use your diagnostic to redistribute time or extend the plan. Study customization choices and deployment as decisions; model development and training, advanced ML techniques, and data/feature engineering are outside the exam's stated job-task scope.
 
 ## What the exam measures
 
-75 multiple-choice or multiple-response questions in 180 minutes. AWS scores 65 and embeds 10 unidentified unscored items. Scores range from 100 to 1,000; 750 passes overall, with no separate domain pass requirement. A scaled 750 does not mean 75% correct. Multiple-response items require all correct choices and no incorrect choices. Unanswered items are incorrect and guessing has no penalty.
+75 multiple-choice or multiple-response questions in 180 minutes. AWS scores 65 and embeds 10 unidentified unscored items. Scores range from 100 to 1,000; 750 passes overall, with no separate domain pass requirement. A scaled 750 does not mean 75% correct. Multiple-response items have two or more correct answers among five or more options; you must select all correct answers to receive credit. The guide lists no other item types (some beta-era reports mentioned ordering or matching items). Unanswered items are incorrect and guessing has no penalty.
+
+Candidates describe long scenario stems in which two options look defensible and one stated constraint decides: least operational overhead, lowest cost, latency, residency or compliance. Read the final sentence first, name the deciding constraint, then eliminate options that violate it. Expect options that pair a real service with a feature it does not have, or that meet only part of the requirement.
 
 ## Coverage and navigation
 
@@ -20,8 +22,8 @@ The 50 hours include selected reading, small labs, the pretest, two full mocks a
 |---|---|---:|---|---|
 | D1 | Models, data and compliance | 31% | 6 tasks / 28 skills | [D1](#models-data-and-compliance) |
 | D2 | Implementation and integration | 26% | 5 tasks / 25 skills | [D2](#implementation-and-integration) |
-| D3 | Safety, security and governance | 20% | 4 tasks / 15 skills | [D3](#security-and-operations) |
-| D4 | Operational efficiency and optimization | 12% | 3 tasks / 16 skills | [D4](#41-manage-cost-and-capacity) |
+| D3 | Safety, security and governance | 20% | 4 tasks / 15 skills | [D3](#safety-security-and-governance) |
+| D4 | Operational efficiency and optimization | 12% | 3 tasks / 16 skills | [D4](#operational-efficiency-and-optimization) |
 | D5 | Testing, validation and troubleshooting | 11% | 2 tasks / 14 skills | [D5](#testing-and-troubleshooting) |
 
 The checklist covers all 20 published tasks and 98 skill IDs. Its short titles and practice prompts are study aids; read each linked official skill statement, including its examples, before marking it covered. AWS describes the exam guide and service lists as non-exhaustive and subject to change. Recheck them before booking.
@@ -32,7 +34,9 @@ Use fictional policy documents for two providers, including a shared topic with 
 
 ## How to allocate the time
 
-Use the weekly checkboxes below and update the corresponding blueprint skills each day. On a normal two-hour day, allow about 25 minutes for the AWS task guide, 65 for the exercise and 30 for fresh questions or a recap. Scale that split for shorter days. Day 02 and both full mock days need a continuous three-hour block; review uses separate scheduled blocks. Add time if using an approved extension. Deploy one implementation per lab; compare alternatives on paper unless the day explicitly calls for a measured comparison.
+Use the weekly checkboxes below and update the corresponding blueprint skills each day. On a normal two-hour day, allow about 25 minutes for the AWS task guide, 65 for the exercise and 30 for fresh questions or a recap. Scale that split for shorter days. Day 02 and both full mock days need a continuous three-hour block; review uses separate scheduled blocks. Add time if using an approved extension. Deploy one implementation per lab; compare alternatives on paper unless the day explicitly calls for a measured comparison. Use the question block for about 10-15 fresh, domain-tagged questions from a bank you have not reserved for a mock.
+
+Weight study by what the guide names. The skill statements name Amazon Bedrock most often, then Lambda, Step Functions, CloudWatch and API Gateway, followed by Guardrails, SageMaker AI, Comprehend and OpenSearch. AgentCore appears only in the in-scope service list. Expect answer options built from these services, and when expanding a day, list the services named in its skills' examples. Exam items also lag product launches: learn the behavior the guide names first (Bedrock Agents, Prompt Flows, custom Knowledge Bases, Kendra, Q Developer), even where a service has since closed to new customers. Treat 2026 additions such as managed Knowledge Bases, the AgentCore harness and Bedrock service tiers as context that may help eliminate options, not as core material.
 
 - Start the [daily schedule](#week-1--bedrock-apis-ingestion-and-retrieval-13-hours)
 - Use the [readiness checklist](#exam-readiness)
@@ -70,21 +74,21 @@ Build a document assistant that can show which source passage supports an answer
 
 ### Day 05 — Build the knowledge base (2 h)
 
-- [ ] Create one custom Bedrock Knowledge Base with S3 and one supported vector store. Record the embedding model, dimensions and domain fit; compare fixed, semantic and hierarchical chunking. Supply tenant, version and effective-date attributes in each document's `.metadata.json` sidecar. Compare OpenSearch Serverless with Aurora PostgreSQL/pgvector, including indexing and partitioning trade-offs. Update one source, synchronize and verify the change with Retrieve; explain when re-embedding and rebuilding the index would be required.
+- [ ] Create one custom Bedrock Knowledge Base with S3 and one supported vector store. Record the embedding model (for example, Titan Text Embeddings), dimensions and domain fit; compare fixed, semantic and hierarchical chunking. Supply tenant, version and effective-date attributes in each document's `.metadata.json` sidecar (at most 10 KB; store the date as a NUMBER such as 20261206 so range filters work). Compare OpenSearch Serverless with Aurora PostgreSQL/pgvector, including indexing and partitioning trade-offs. Update one source, synchronize and verify the change with Retrieve; sketch how an S3 event or EventBridge schedule would trigger incremental sync, and explain when re-embedding and rebuilding the index would be required.
 
-**Lab distinction:** This exercise uses a custom knowledge base so you can inspect its vector-store configuration. Fully managed Knowledge Bases use `managedSearchConfiguration`, always use hybrid retrieval, and have different reranking/filter options. Follow the documentation for your chosen knowledge-base type.
+**Lab distinction:** This exercise uses a custom knowledge base so you can inspect its vector-store configuration. Fully managed Knowledge Bases (generally available since June 2026) use `managedSearchConfiguration`: the service chooses the search strategy, there is no search-type override, and reranking/filter options differ. Follow the documentation for your chosen knowledge-base type.
 
 **Exit test:** Show the old and new retrieved passage for the same question.
 
 ### Day 06 — Diagnose retrieval quality (2 h)
 
-- [ ] Compare Retrieve with RetrieveAndGenerate. Try an exact policy code, a paraphrase and a two-part question. Compare semantic and supported hybrid search, then test tenant filtering, reranking, query expansion and decomposition. Treat keyword-only search as a conceptual or direct-store comparison: the custom Knowledge Bases API exposes `SEMANTIC` and `HYBRID`, with hybrid requiring a supported store and filterable text field. Distinguish missing candidates from poor ranking and query handling.
+- [ ] Compare Retrieve with RetrieveAndGenerate. Try an exact policy code, a paraphrase and a two-part question. Compare semantic and supported hybrid search, then test tenant filtering, reranking, query expansion and decomposition. Treat keyword-only search as a conceptual or direct-store comparison: the custom Knowledge Bases API exposes `SEMANTIC` and `HYBRID`, with hybrid requiring a supported store (Amazon RDS, OpenSearch Serverless or MongoDB) and a filterable text field. Distinguish missing candidates from poor ranking and query handling.
 
 **Exit test:** For each miss, name one measurable change and retest.
 
 ### Day 07 — Version and test prompts (1 h)
 
-- [ ] Use Bedrock Prompt Management or a versioned template repository for variables, role instructions, structured output and an abstain rule. Validate output against a schema. Walk through a clarifying follow-up using persisted conversation history. Draw a Bedrock Flow with a branch and run three regression cases across two prompt versions.
+- [ ] Use Bedrock Prompt Management or a versioned template repository for variables, role instructions, structured output and an abstain rule; compare a plain instruction with a chain-of-thought instruction pattern. Validate output against a schema. Walk through a clarifying follow-up using conversation history persisted in DynamoDB. Draw a Bedrock Flow with a branch and run three regression cases across two prompt versions.
 
 **Exit test:** Keep a known-good version and the rule for rolling back.
 
@@ -104,19 +108,19 @@ Extend the assistant with one tool. Decide when an agent, a workflow or a direct
 
 ### Day 09 — Run an agent (2 h)
 
-- [ ] Use an AgentCore managed harness with one tool, or deploy a Strands agent on AgentCore Runtime; choose one route. Trace a tool call and a failure. Compare session state with long-term Memory, Gateway with tool execution, and Identity with business authorization. Identify MCP client/server roles, and compare a stateless Lambda MCP server with an ECS-hosted server. Set an iteration limit, tool timeout and least-privilege execution role.
+- [ ] Deploy a Strands agent with one tool on AgentCore Runtime, or use an AgentCore managed harness if setup is quicker; the skill statements name Strands, while AgentCore appears only in the service list. Keep the deployment small. Trace a tool call and a failure. Compare session state with long-term Memory, Gateway with tool execution, and Identity with business authorization. Identify MCP client/server roles, and compare a stateless Lambda MCP server with an ECS-hosted server for complex or long-running tools. MCP's July 2026 revision made the protocol stateless, so decide on runtime limits, dependencies and long-lived connections rather than session affinity. Set an iteration limit, tool timeout and least-privilege execution role.
 
 **Exit test:** Explain where identity, state and the stopping condition belong.
 
-### Day 10 — Orchestrate approval and recovery (2 h)
+### Day 10 — Orchestrate with Step Functions (2 h)
 
-- [ ] Design a Step Functions Standard workflow that waits for a human decision before applying a fictional policy change. Add timeout, bounded retries, a circuit breaker, duplicate-delivery handling and a rejected-approval path. Explain how the task token resumes execution. Express supports request-response integrations, but not `.waitForTaskToken` or `.sync`; compare that constraint with Standard and Bedrock Flows.
+- [ ] Design a Step Functions Standard workflow that waits for a human decision before applying a fictional policy change. Add timeout, bounded retries, a circuit breaker, duplicate-delivery handling and a rejected-approval path. Explain how the task token resumes execution. Express workflows run for at most five minutes and support only request-response integrations; Standard adds `.sync` and `.waitForTaskToken` where the target service supports them. Compare that constraint with Bedrock Flows. On paper, reuse Step Functions for the other patterns the guide names: a bounded ReAct/chain-of-thought loop with a stop condition, content-based routing to specialized models, a clarification step and a Lambda moderation check.
 
-**Exit test:** Walk through an approval, a timeout and a duplicate event.
+**Exit test:** Walk through an approval, a timeout and a duplicate event, and name the stop condition of the reasoning loop.
 
 ### Day 11 — Choose inference and deployment (1.5 h)
 
-- [ ] Compare Bedrock on-demand, provisioned and batch inference with a SageMaker AI real-time endpoint. Match each to bursty chat, predictable interactive traffic or overnight processing, checking model/Region support and provisioned-capacity commitments. Review GPU memory, model loading, container scaling and model cascading. Distinguish application routing among models from supported Bedrock prompt routing and cross-Region routing of the same model.
+- [ ] Compare Bedrock on-demand, provisioned and batch inference with SageMaker AI real-time, asynchronous and serverless endpoints. Match each to bursty chat, predictable interactive traffic or overnight processing, checking model/Region support and provisioned-capacity commitments. Note the Bedrock service tiers added after the guide was written (Reserved, Priority, Standard, Flex), and that a customized Bedrock model needs Provisioned Throughput unless on-demand custom model deployment supports it. Review GPU memory, model loading, container scaling and model cascading. Distinguish application routing among models from supported Bedrock prompt routing and cross-Region routing of the same model.
 
 **Exit test:** Select a deployment for each workload and defend the trade-off.
 
@@ -128,13 +132,13 @@ Extend the assistant with one tool. Decide when an agent, a workflow or a direct
 
 ### Day 13 — Enterprise APIs and events (1.5 h)
 
-- [ ] Map API Gateway, Lambda, SQS, EventBridge and an existing service. Design an API contract with token limits, timeouts and errors; trace streaming through a supported REST proxy integration or WebSocket path, and add an idempotent background worker. Identify throttling, bounded retries, dead-letter handling, federation, private connectivity and allowed Regions. Sketch an AppConfig-driven model adapter and centralized GenAI gateway, including fallback and audit controls; contrast Outposts/on-premises integration with Wavelength edge use cases.
+- [ ] Map API Gateway, Lambda, SQS, EventBridge and an existing service. Design an API contract with token limits, timeouts and errors; trace streaming through a supported REST proxy integration or WebSocket path, and add an idempotent background worker. Identify API Gateway request validation and usage-plan throttling, SDK exponential backoff with jitter, dead-letter handling, federation, private connectivity and allowed Regions. Sketch an AppConfig-driven model adapter and centralized GenAI gateway, including fallback and audit controls; contrast Outposts/on-premises integration with Wavelength edge use cases.
 
 **Exit test:** Draw both request paths and show how a duplicate is handled.
 
 ### Day 14 — Integration and service sweep (1 h)
 
-- [ ] Review Bedrock Flows, OpenAPI, Amplify, AppConfig, Kiro/Q Developer, legacy Kendra/Q Business, Amazon Quick, and AWS Agent Squad. Inspect one AI-generated SDK suggestion against its API contract and a test. Compare a single agent, a supervisor with specialists, and ensemble aggregation. Scan the official in-scope list and flag unfamiliar services for targeted reading, including any access/lifecycle restrictions; a service can remain exam-relevant after closing to new customers.
+- [ ] Review Bedrock Flows (Prompt Flows in the guide), OpenAPI, Amplify, AppConfig, Q Developer and its successor Kiro (Q Developer IDE plugins reach end of support on April 30, 2027), Kendra and Q Business (closed to new customers since July 30, 2026, still in scope), AWS Quick (listed in the guide as Amazon Quick) and AWS Agent Squad. Inspect one AI-generated SDK suggestion against its API contract and a test. Compare a single agent, a supervisor with specialists, and ensemble aggregation. Scan the official in-scope list, starting with the services flagged under [in-scope services](#what-to-study-and-practice), and flag unfamiliar ones for targeted reading, including any access/lifecycle restrictions; a service can remain exam-relevant after closing to new customers.
 
 **Exit test:** Write one service-choice question for each unfamiliar category.
 
@@ -148,43 +152,43 @@ Use the assistant to test who can retrieve a document, how well it answers, and 
 
 ### Day 15 — Tenant access and privacy (2 h)
 
-- [ ] Put a distinct policy in each fictional tenant. Derive the retrieval filter on the server from authenticated identity and authorize tool access there too. Test both tenants, a forged tenant parameter and missing identity; reject unauthorized requests before retrieval. Inspect raw references and scope response caches by authorization and source/prompt/model versions. Review IAM, KMS, PrivateLink, applicable Lake Formation controls, retention and protected logging. Contrast Macie discovery, Comprehend PII detection and Guardrails masking; content filters do not enforce tenant authorization.
+- [ ] Put a distinct policy in each fictional tenant. Derive the retrieval filter on the server from authenticated identity and authorize tool access there too. Test both tenants, a forged tenant parameter and missing identity; reject unauthorized requests before retrieval. Inspect raw references and scope response caches by authorization and source/prompt/model versions. Review IAM, KMS, VPC endpoints/PrivateLink, applicable Lake Formation controls, S3 Lifecycle retention, CloudWatch data-access monitoring and protected logging. Contrast Macie discovery, Comprehend PII detection and Guardrails masking; content filters do not enforce tenant authorization.
 
 **Exit test:** Each tenant retrieves only its allowed policy; forged or missing identity cannot retrieve documents or reuse the other tenant's cached answer.
 
 ### Day 16 — Safety, governance and fairness (2 h)
 
-- [ ] Configure or inspect input/output Guardrails, including content/prompt-attack filters, denied topics, sensitive-data and grounding checks. Use harmless fixtures for prompt injection and jailbreak detection, recording both missed detections and false positives. Compare synchronous streaming checks with asynchronous delivery; asynchronous mode can expose unchecked chunks and does not support sensitive-information masking. Trace a model card, source lineage, prompt approval and audit evidence; define a policy owner and human escalation. Compare quality across two language groups as a small fairness smoke test, not proof of unbiased behavior.
+- [ ] Configure or inspect input/output Guardrails, including content/prompt-attack filters, denied topics, sensitive-data and grounding checks. Use harmless fixtures for prompt injection and jailbreak detection, recording both missed detections and false positives. Compare synchronous streaming checks with asynchronous delivery; asynchronous mode can expose unchecked chunks and does not support sensitive-information masking. Draw the defense-in-depth layers the guide names: a Comprehend pre-filter, Guardrails, Lambda post-validation and API Gateway response filtering. Trace a SageMaker AI model card, Glue Data Catalog lineage, prompt approval, CloudWatch Logs decision logs and CloudTrail audit evidence; define a policy owner and human escalation. Compare quality across two language groups as a small fairness smoke test, not proof of unbiased behavior, and note where SageMaker Clarify and CloudWatch fairness metrics would fit.
 
 **Exit test:** Keep a policy decision, audit evidence and a disaggregated quality result.
 
 ### Day 17 — Evaluate retrieval, answers and tools (2 h)
 
-- [ ] Create 10-15 labeled cases covering exact IDs, paraphrases, follow-ups, abstention, tenant isolation and tool failure. Keep some cases held out from prompt tuning. Score retrieval precision/recall at k and latency separately from answer faithfulness, correctness, relevance, consistency, fluency and citation accuracy. Add tool-choice accuracy, completion rate and execution efficiency. Inspect Bedrock Model Evaluations/RAG evaluation, and compare human review, an LLM judge and deterministic checks; a tiny lab set is a smoke test, not a production acceptance sample.
+- [ ] Create a golden dataset of 10-15 labeled cases covering exact IDs, paraphrases, follow-ups, abstention, tenant isolation and tool failure. Keep some cases held out from prompt tuning. Score retrieval precision/recall at k and latency separately from answer faithfulness, correctness, relevance, consistency, fluency and citation accuracy. Add tool-choice accuracy, completion rate and execution efficiency. Inspect Bedrock Model Evaluations/RAG evaluation and an agent evaluation (AgentCore Evaluations scores tool selection and goal success), and compare human review, an LLM judge and deterministic checks; a tiny lab set is a smoke test, not a production acceptance sample.
 
 **Exit test:** Identify a retrieval miss and a generation error on different cases.
 
 ### Day 18 — Cost, latency and quotas (1.5 h)
 
-- [ ] Compare prefix/prompt caching with exact and semantic response caching, including model support, minimum prefixes, expiry, tenant scope and invalidation. Calculate cost per successful answer across model tokens, embeddings, retrieval/reranking, guardrails, storage and hosting. Measure first-token and total latency, and inspect applicable request/token quotas. Compare batching, prompt compression/context pruning, output caps, smaller-model routing and capacity headroom. For latency, consider parallel independent calls, precomputation and supported latency-optimized inference. Distinguish SageMaker endpoint auto-scaling from Bedrock-managed capacity.
+- [ ] Compare prefix/prompt caching with exact (request-hash) and semantic response caching, plus CloudFront edge caching, including model support, minimum prefixes, expiry, tenant scope and invalidation. Calculate cost per successful answer across model tokens, embeddings, retrieval/reranking, guardrails, storage and hosting. Measure first-token and total latency, and inspect applicable request/token quotas. Compare batching, prompt compression/context pruning, output caps, smaller-model routing and capacity headroom. For latency, consider parallel independent calls, precomputation, supported latency-optimized inference (the guide's term; still a preview for a few older models) and the Priority service tier. Distinguish SageMaker endpoint auto-scaling from Bedrock-managed capacity.
 
 **Exit test:** Propose one measured improvement for a burst and one for steady load.
 
 ### Day 19 — Observability and fault isolation (1.5 h)
 
-- [ ] Build a dashboard sketch with latency, tokens, throttles, tool errors, index freshness, drift and cost anomalies. Profile retrieval, inference and downstream calls separately. Compare CloudWatch metrics, opt-in Bedrock model invocation logging, Logs Insights, CloudTrail audit and instrumented X-Ray/distributed traces. Supply evaluation-derived custom quality metrics; token/latency metrics alone cannot detect hallucinations. Diagnose stale ingestion, context overflow, malformed tool output and embedding/model-dimension mismatch; include an index-validation or maintenance action.
+- [ ] Build a dashboard sketch with latency, tokens, throttles, tool errors against per-tool usage baselines, index freshness, drift and AWS Cost Anomaly Detection alerts. Profile retrieval, inference and downstream calls separately. Compare CloudWatch metrics, opt-in Bedrock model invocation logging, Logs Insights, CloudTrail audit and instrumented X-Ray/distributed traces. Supply evaluation-derived custom quality metrics; token/latency metrics alone cannot detect hallucinations. Diagnose stale ingestion, context overflow, malformed tool output and embedding/model-dimension mismatch; include an index-validation or maintenance action.
 
 **Exit test:** Record symptom, first signal, repair and a confirming metric.
 
 ### Day 20 — Regression and release decisions (1 h)
 
-- [ ] Use regression cases to tune two prompt or model configurations, changing supported temperature/top-p/top-k parameters deliberately. Compare repeated outputs for consistency and semantic drift, then assess the chosen configurations on the held-out cases without tuning against those results. Design an A/B test or canary with synthetic user journeys, a quality floor, a latency limit and a rollback owner. Outline feedback annotation, protected logging and automated stakeholder reporting of cost, quality, policy violations and business impact.
+- [ ] Use regression cases to tune two prompt or model configurations, changing supported temperature/top-p/top-k parameters deliberately. Compare repeated outputs for consistency and semantic drift, then assess the chosen configurations on the held-out cases without tuning against those results. Design an A/B test or canary with synthetic user journeys (CloudWatch Synthetics), a quality floor, a latency limit and a rollback owner. Outline feedback annotation (Ground Truth or Augmented AI), protected logging and automated stakeholder reporting in Quick Sight or Managed Grafana covering cost, quality, policy violations and business impact.
 
 **Exit test:** Write a short release decision with a reproducible reason.
 
 ### Day 21 — Independent full mock (3 h)
 
-- [ ] Use one untouched 75-question test from a single independent provider, such as Frank Kane or Tutorials Dojo. Reserve that set in advance so daily drills do not expose its questions. Use normal exam conditions. Mark uncertain answers and record confidence before seeing explanations. Use your approved time allowance if different; review happens on Day 22.
+- [ ] Use one untouched 75-question test from a single independent provider (see [resources](#what-to-study-and-practice)). Reserve that set in advance so daily drills do not expose its questions. Use normal exam conditions. Mark uncertain answers and record confidence before seeing explanations. Use your approved time allowance if different; review happens on Day 22.
 
 **Exit test:** Save elapsed time and a list of missed or guessed task IDs.
 
@@ -234,7 +238,7 @@ Use new scenarios to find out whether you can transfer what you learned.
 
 ### Day 28 — Make the booking decision (1 h)
 
-- [ ] Use the [readiness checklist](#exam-readiness). If a gap remains, add study blocks targeted at the failed skills and try another unseen set. If ready, confirm your exam time, language, accommodation and identification requirements. Request accommodations before registering, including ESL +30 if eligible. Candidates aged 13-17 also need parent/legal-guardian consent under AWS's teen testing policy.
+- [ ] Use the [readiness checklist](#exam-readiness). If a gap remains, add study blocks targeted at the failed skills and try another unseen set. If ready, keep the provisional booking and confirm your exam time, language, accommodation and identification requirements; otherwise reschedule it more than 24 hours before the appointment. Request accommodations before registering, including ESL +30 if eligible. Candidates aged 13-17 also need parent/legal-guardian consent under AWS's teen testing policy.
 
 **Exit test:** Decide whether to sit or extend, using your evidence.
 
@@ -390,9 +394,9 @@ An overnight report can wait, a chat needs immediate feedback, and a human must 
 
 **Resources:** [AWS Domain 2 task guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain2.html) · [Client-side tool use](https://docs.aws.amazon.com/bedrock/latest/userguide/tool-use-client-side.html) · [Callback support](https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html)
 
-### Security and operations
+### Safety, security and governance
 
-Domains 3 and 4 / 20% and 12% / Use the tenant test, cost model and dashboard to answer each prompt.
+Domain 3 / 20% / Use the tenant test, guardrail fixtures and audit trail to answer each prompt. Candidates report safety and PII controls inside scenarios from every domain.
 
 #### 3.1 Apply safety controls
 
@@ -432,6 +436,12 @@ Domains 3 and 4 / 20% and 12% / Use the tenant test, cost model and dashboard to
 
 - [ ] **3.4.3** Translate a written policy into a test, a control and an owner. — *Day 16, 20*
 
+**Resources:** [AWS Domain 3 task guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain3.html) · [Guardrails with streaming](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-streaming.html)
+
+### Operational efficiency and optimization
+
+Domain 4 / 12% / Use the cost model and dashboard to answer each prompt.
+
 #### 4.1 Manage cost and capacity
 
 - [ ] **4.1.1** Estimate token use, compress/prune context or cap output, and measure quality loss. — *Day 18*
@@ -470,7 +480,7 @@ Domains 3 and 4 / 20% and 12% / Use the tenant test, cost model and dashboard to
 
 - [ ] **4.3.6** Use a fixed dataset and output differences to investigate a quality regression. — *Day 17, 19*
 
-**Resources:** [AWS Domain 3 task guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain3.html) · [AWS Domain 4 task guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain4.html)
+**Resources:** [AWS Domain 4 task guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain4.html) · [Prompt caching](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html)
 
 ### Testing and troubleshooting
 
@@ -520,7 +530,7 @@ Use the authenticated tenant to restrict retrieval. Check raw references. Scope 
 
 **A regional endpoint is throttled.**
 
-Inspect the model and the quota for the invocation mode/profile actually in use. A supported cross-Region inference profile routes the same model among its allowed Regions; check residency, IAM/SCP permissions and profile-specific quotas. Regional routing does not guarantee recovery from throttling or failure; add bounded retries, circuit breaking and an explicit fallback/degraded path. Switching models requires separate selection logic.
+Inspect the model and the quota for the invocation mode/profile actually in use. A geographic cross-Region inference profile routes the same model among Regions in one geography; a global profile routes among all supported commercial Regions. Check residency, IAM/SCP permissions for every destination Region and profile-specific quotas; inference profiles do not apply to Provisioned Throughput. Regional routing does not guarantee recovery from throttling or failure; add bounded retries, circuit breaking and an explicit fallback/degraded path. Switching models requires separate selection logic.
 
 **A canary sounds fluent but invents details.**
 
@@ -576,11 +586,11 @@ Use the official task pages to resolve scope questions and product documentation
 
 - [Official Practice Exam (English)](https://skillbuilder.aws/learn/HNPB91W7JE/official-practice-exam-aws-certified-generative-ai-developer--professional-aipc01--english/WQAJK2UA19) — Reserve for Day 26: 75 questions, 180 minutes and scaled scoring. Retakes reuse the same questions in a different order. Confirm enrollment and language availability before starting the plan.
 
-- [Frank Kane/Sundog](https://www.sundog-education.com/) or [Tutorials Dojo](https://portal.tutorialsdojo.com/product-category/practice-exams/) — Choose one independent source and reserve complete, unseen 75-question sets; shorter diagnostic/review sets are not full mocks. Verify its current AIP-C01 coverage before buying.
+- [Frank Kane/Sundog](https://www.sundog-education.com/) or [Tutorials Dojo](https://portal.tutorialsdojo.com/product-category/practice-exams/) — Choose one independent source and reserve complete, unseen 75-question sets; shorter diagnostic/review sets are not full mocks. Verify its current AIP-C01 coverage and full-set count before buying: a 2026 Tutorials Dojo forum thread called its AIP-C01 set poorly aligned, and candidates report that third-party scores predict real results weakly. Candidates rate the free 20-question official set as the closest match to the exam.
 
 - [Technologies and concepts](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-technologies-concepts.html) — Use on Day 25 to sweep hybrid cloud, IaC, containers and enterprise integration.
 
-- [In-scope services](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/aip-01-in-scope-services.html) — For each unfamiliar service, name one use case and its closest alternative.
+- [In-scope services](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/aip-01-in-scope-services.html) — For each unfamiliar service, name one use case and its closest alternative. Start with exam-relevant services the schedule mentions briefly or not at all: Cognito, IAM Identity Center, WAF, Secrets Manager, DynamoDB, ElastiCache, Neptune, CloudFront and Lambda@Edge, SNS, Kinesis, Lex, Rekognition, SageMaker Clarify, Model Monitor, Ground Truth, Augmented AI, JumpStart, EKS/Fargate/ECR and Route 53.
 
 - [Out-of-scope services](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/aip-01-out-of-scope-services.html) — Use this and the exam guide to limit time spent on specialist topics.
 
@@ -590,13 +600,13 @@ Use the official task pages to resolve scope questions and product documentation
 
 - [AgentCore managed harness](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-get-started.html) — Build one tool-using agent. Classic action groups can be studied from their lifecycle guide.
 
-- [Agents Classic lifecycle](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html) — Agents Classic closed to new customers July 30, 2026. Existing access can differ.
+- [Agents Classic lifecycle](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html) — Agents Classic closed to new customers on July 30, 2026; accounts with Bedrock Agents activity in the previous 12 months keep access.
 
 - [Step Functions integration patterns](https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html) — Check callback, synchronous and request-response support by workflow type.
 
 - [SageMaker deployment guardrails](https://docs.aws.amazon.com/sagemaker/latest/dg/deployment-guardrails.html) — Review traffic shifting, alarms and rollback for a customized model.
 
-- [Tenant-aware retrieval](https://aws.amazon.com/blogs/machine-learning/customize-answers-per-tenant-in-amazon-bedrock-managed-knowledge-base/) — Work through a metadata filter derived from the authenticated tenant.
+- [Tenant-aware retrieval](https://aws.amazon.com/blogs/machine-learning/customize-answers-per-tenant-in-amazon-bedrock-managed-knowledge-base/) — Managed-KB retrieval instructions plus a metadata filter built on the server from the authenticated tenant; the post notes that retrieval instructions are not an authorization boundary.
 
 - [Retrieval configuration](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-config.html) — Check supported search types, metadata sidecars, filters, reranking and query decomposition for the selected knowledge-base type.
 
@@ -619,6 +629,7 @@ At review time, the exam lists at $300 and one month of individual Skill Builder
 Complete these checks before Day 01; initial account/environment setup is outside the 50-hour revision budget:
 
 - [ ] Confirm access to the question set, pretest and final official exam in your chosen language, or reserve separate independent fallbacks. Check that daily drills will not expose the reserved questions.
+- [ ] Request ESL +30 or other accommodations first, then book a provisional exam slot a few days after Day 28 to fix the deadline. AWS allows free rescheduling or cancellation until 24 hours before the appointment; check any reschedule limit in your certification account.
 - [ ] Prepare Node.js/TypeScript, AWS SDK for JavaScript v3, AWS credentials and a least-privilege lab role. Verify access to two suitable Bedrock models, an embedding model, the selected vector store and one AgentCore route in a supported Region. Use the AgentCore CLI/SDK version required by its current guide; its quickstart may use Python separately from the TypeScript assistant.
 - [ ] Prefer a managed Skill Builder lab when it supports the exercise. For personal AWS work, use fictional data, set a spending budget, and record every billable resource. Keep the application thin; a diagram and a worked failure case are sufficient for deployment, approval orchestration and hybrid-network comparisons.
 - [ ] Remove resources after their final use. Delete the knowledge base and separately clean up its vector store/capacity, S3 objects/versions, endpoints, AgentCore resources and retained logs as applicable. Confirm deletion rather than assuming removal of one parent resource removes all dependencies. Keep only the small resources needed for later exercises within your budget.
