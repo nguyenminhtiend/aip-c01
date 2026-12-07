@@ -1,6 +1,10 @@
 # Lessons
 
-No detailed lessons have been generated.
+- [Day 01 — Baseline and Exam Map](day-01.md): 60-minute assessment session, current exam facts and blueprint orientation. Read its setup and baseline instructions before the post-assessment map. [Document review](../reviews/day-01-review.md) is separate from learner completion.
+
+- [Day 02 — Official Pretest](day-02.md): access, timed sitting, pacing, result capture and Day 03 analysis handoff. This is assessment guidance; learner results remain pending.
+
+Other daily lessons have not been generated.
 
 When requested, use `day-XX.md` and follow the lesson requirements in [AGENTS.md](../AGENTS.md). Keep the title, time allowance and exit test aligned with [plan.md](../plan.md), and use the official IDs mapped in [COVERAGE-MATRIX.md](../COVERAGE-MATRIX.md).
 

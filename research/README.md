@@ -4,6 +4,8 @@ The exam-scope baseline was checked on **2026-12-07** against the current Englis
 
 ## Official source register
 
+[Day 01 baseline and exam-map research](day-01-baseline-and-exam-map.md) checks current exam facts, all task/skill statements for orientation and the free official question-set links as of 2026-12-07. Signed-in access and assessment execution remain unverified. This scope review does not complete detailed Domain 5 or appendix implementation research.
+
 | ID | Source | Baseline use | State |
 |---|---|---|---|
 | OFF-ROOT | [Exam guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html) | Domain weights, exam structure and target-job scope. | Scope checked 2026-12-07 |
@@ -20,6 +22,8 @@ The exam-scope baseline was checked on **2026-12-07** against the current Englis
 See [COVERAGE-MATRIX.md](../COVERAGE-MATRIX.md) for the baseline and [initialization review](../reviews/initialization.md) for validation evidence. These source checks establish curriculum scope; they do not validate every product claim already present in the roadmap.
 
 ## Research note convention
+
+[Day 02 assessment research](day-02-pretest.md), checked 2026-12-07, records official links, subscription requirements, fallback constraints and diagnostic methods. Public-source research is complete with enrolled access, count/timing, feedback and results explicitly pending. It does not complete technical skill or appendix research.
 
 Use `domain-XX.md` for domain-wide skill research, `day-XX-topic.md` for daily research, or `shared-topic.md` for a fact reused across days. Each note must record its official skill/concept/service references, date, source URLs and sections, verified claims, relevant API/model/Region/version limits, unresolved questions and the artifacts that will use it. Follow [AGENTS.md](../AGENTS.md).
 

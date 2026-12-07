@@ -1,6 +1,6 @@
 # AIP-C01 progress
 
-**Initialized: 2026-12-07.** Repository scope is established. Domain 1–4 research was completed on 2026-12-07 and re-checked by a [same-day source audit](reviews/2026-12-07-research-audit.md); daily teaching material and learner work have not started. [plan.md](plan.md) remains the authoritative 28-day / 50-hour roadmap.
+**Initialized: 2026-12-07.** Repository scope is established. Domain 1–4 research was completed on 2026-12-07 and re-checked by a [same-day source audit](reviews/2026-12-07-research-audit.md). Day 01 orientation/baseline and [Day 02 assessment guidance](lessons/day-02.md) are generated and document-verified; learner results and exit-test completion remain pending. [plan.md](plan.md) remains the authoritative 28-day / 50-hour roadmap.
 
 ## Initialization
 
@@ -21,7 +21,7 @@
 
 **Research** checks the day's skill statements/examples and current implementation facts. **Generation** creates the requested day-appropriate lesson, exercise, assessment guidance or review sheet. **Verification** reviews that material and records any necessary execution. **Learner** records the learner's exit-test result. Never infer one state from another. The exam-scope research completed during initialization does not complete daily research. Domain research can contribute to several days without completing each day's other domains, prerequisites or implementation checks.
 
-Current daily totals: research **0/28** done (**19/28 in progress** with Domain 1, Domain 2, Domain 3 and/or Domain 4 contributions); generation **0/28** done; verification **0/28** done; learner **0/28** done. No detailed lessons or executable labs exist.
+Current daily totals: research **2/28** done (**19/28 in progress** with Domain 1, Domain 2, Domain 3 and/or Domain 4 contributions); generation **2/28** done; verification **2/28** done; learner **0/28** done. Days 01–02 are assessment/orientation sessions; verification covers sources, documents and diagnostic methods. Signed-in assessment access/execution is unverified. No technical labs or new question sets exist.
 
 ## Domain research tracker
 
@@ -39,8 +39,8 @@ The generated research note is not daily lesson generation. The domain review ch
 
 | Day | Existing roadmap activity | Hours | Research | Generation | Verification | Learner | Evidence / next action |
 |---|---|---:|---|---|---|---|---|
-| 01 | [Baseline and exam map](plan.md#day-01--baseline-and-exam-map-1-h) | 1 | Not started | Not started | Not started | Not started | Await requested day work. |
-| 02 | [Official Pretest](plan.md#day-02--official-pretest-3-h) | 3 | Not started | Not started | Not started | Not started | Await requested day work. |
+| 01 | [Baseline and exam map](plan.md#day-01--baseline-and-exam-map-1-h) | 1 | Done | Done | Done | Not started | [Research](research/day-01-baseline-and-exam-map.md), [lesson](lessons/day-01.md), [baseline instructions](assessments/day-01-baseline.md), [diagnostic template](assessments/day-01-diagnostic-template.md), [document review](reviews/day-01-review.md). Confirm signed-in access; take the cold set and supply three weak task areas. |
+| 02 | [Official Pretest](plan.md#day-02--official-pretest-3-h) | 3 | Done | Done | Done | Not started | [Research](research/day-02-pretest.md), [guide](lessons/day-02.md), [pending result template](assessments/day-02-result.md), [review](reviews/day-02-review.md). Source/document verification only. Full 3 h preserved for the timed sitting; analysis in Day 03. Account access, first-attempt results and time-pressure misses pending. |
 | 03 | [Requirements and model APIs](plan.md#day-03--requirements-and-model-apis-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md), [Domain 4 source research](research/domain-04.md); finish day-specific research and checks before generation. |
 | 04 | [Validate and ingest source data](plan.md#day-04--validate-and-ingest-source-data-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
 | 05 | [Build the knowledge base](plan.md#day-05--build-the-knowledge-base-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md), [Domain 4 source research](research/domain-04.md); finish day-specific research and checks before generation. |
@@ -78,9 +78,10 @@ The generated research note is not daily lesson generation. The domain review ch
 
 ## Coverage and assessment tracking
 
-- Skill research: **84/98** source-researched (all Domain 1–4 skills), with [Domain 1](reviews/domain-01-research.md), [Domain 2](reviews/domain-02-research.md), [Domain 3](reviews/domain-03-research.md) and [Domain 4](reviews/domain-04-research.md) research reviews. Teaching/lab/assessment verification remains **0/98**. All day mappings are preserved; research is not mastery.
+- Skill research: **84/98** source-researched (all Domain 1–4 skills), with [Domain 1](reviews/domain-01-research.md), [Domain 2](reviews/domain-02-research.md), [Domain 3](reviews/domain-03-research.md) and [Domain 4](reviews/domain-04-research.md) research reviews. Technical teaching/lab/assessment verification remains **0/98**. Day 01 re-reads all 98 statements for task orientation only; it does not complete Domain 5 implementation research or verify skills. All day mappings are preserved; research is not mastery.
 - Appendix evidence: [Domain 1](research/domain-01.md#appendix-context-and-remaining-gaps), [Domain 2](research/domain-02.md#appendix-context-and-remaining-gaps), [Domain 3](research/domain-03.md#appendix-context-and-remaining-gaps) and [Domain 4 context](research/domain-04.md#appendix-context-and-remaining-gaps) cover relevant concepts/services, but **0/20 concepts** and **0/106 named service/feature entries** have a separately completed appendix audit. Keep broader per-entry use cases/comparisons and category completion pending.
-- Day 01 question set and Day 02 pretest: not taken. Reserve sets and confirm access as the roadmap requires.
+- Day 01 question set: [free official links and baseline instructions](assessments/day-01-baseline.md) and [diagnostic template](assessments/day-01-diagnostic-template.md) are available; actual first-attempt results and three weakest tasks remain **pending**. Public reachability/free-resource description checked 2026-12-07; signed-in item identity, enrollment, launch and feedback behavior remain unverified.
+- Day 02 [instructions](lessons/day-02.md) and [result template](assessments/day-02-result.md) are generated; sitting, score, domain/task diagnosis and learner exit test remain **pending**. Keep all 3 h for the timed pretest and explanations in Day 03's first 20 minutes and recap. Additional analysis is a separately recorded proposal, not an automatic extension of the roadmap.
 - Day 21 independent mock and Day 26 official practice exam: not taken; keep these sets untouched by daily drills. See [assessment conventions](assessments/README.md).
 - Days 23-24 repair topics: intentionally unselected until actual error evidence exists. The plan already assigns some comparison skills to Day 24.
 - Day 28 readiness decision: pending learner evidence. This tracker does not add a new score target or booking rule.
@@ -90,9 +91,9 @@ The generated research note is not daily lesson generation. The domain review ch
 | Dependency | State | Required evidence / handling |
 |---|---|---|
 | Account, model/Region and lab environment access | Unverified | Confirm selected services, permissions, quotas and versions before execution. |
-| Skill Builder and independent assessment availability | Unverified | Confirm enrollment, language, timing, score format and set reservations; use roadmap fallbacks if needed. |
+| Skill Builder and independent assessment availability | Public sources checked; account checks pending | [Day 02 research](research/day-02-pretest.md) records direct URL reachability, subscriptions and a conditional full-length fallback. Confirm enrolled title, entitlement, language, count, timer, score format and separate untouched sets. |
 | Current product behavior and lifecycle notes | In progress | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md), [Domain 3](research/domain-03.md) and [Domain 4](research/domain-04.md) researched, including lifecycle, MCP/SDK versions, safety/privacy, governance, caching, quotas, performance and observability constraints; Domain 5 and selected execution checks remain pending. |
-| Detailed curriculum generation | Deferred by current scope | Domain 1–4 research notes produced; daily lessons, executable labs and question sets await a later request. |
+| Detailed curriculum generation | Days 01–02 generated; later days pending | Day 01 assessment/orientation materials and [Day 02 assessment guide](lessons/day-02.md) with [pending result template](assessments/day-02-result.md) are available. Domain 1–4 research remains separate; other daily lessons, executable labs and question sets await a request. |
 
 ## Update procedure
 

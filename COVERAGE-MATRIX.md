@@ -4,7 +4,7 @@
 
 This matrix preserves the study-day assignments in [plan.md](plan.md). Skill IDs are official; task titles and focus labels below are brief study aids. Read the linked full AWS statements, including their examples, before treating a skill as addressed. Some mapped days provide prerequisites or review rather than the main explanation.
 
-**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). **Domain 4 research is available for all 16 skills** in [research/domain-04.md](research/domain-04.md), with its [research review](reviews/domain-04-research.md). Teaching, executable labs, assessments and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
+**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). **Domain 4 research is available for all 16 skills** in [research/domain-04.md](research/domain-04.md), with its [research review](reviews/domain-04-research.md). [Day 01 orientation and baseline instructions](#day-01-orientation-and-diagnostic) are generated and document-reviewed. Technical teaching, executable labs, assessment results and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
 
 ## Domain baseline
 
@@ -18,6 +18,33 @@ Weights apply to scored exam content, not guaranteed question counts or prescrib
 | D4 | [Operational Efficiency and Optimization for GenAI Applications](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain4.html) | 12% | 3 | 16 |
 | D5 | [Testing, Validation, and Troubleshooting](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain5.html) | 11% | 2 | 14 |
 | **Total** | | **100%** | **20** | **98** |
+
+## Day 01 orientation and diagnostic
+
+The [Day 01 lesson](lessons/day-01.md) maps all five domains and 20 tasks within the unchanged one-hour baseline activity. Its [task self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) lists each task and its official skill range. These are orientation/diagnostic links, not additional skill-to-day assignments or implementation/mastery evidence; the 98 skill rows below retain their original mappings and pending technical teaching/assessment status.
+
+| Domain | Tasks oriented and self-assessed | Evidence |
+|---|---|---|
+| D1 | 1.1–1.6 | [Task map](lessons/day-01.md#after-the-assessment-blueprint-overview); [self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) |
+| D2 | 2.1–2.5 | [Task map](lessons/day-01.md#after-the-assessment-blueprint-overview); [self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) |
+| D3 | 3.1–3.4 | [Task map](lessons/day-01.md#after-the-assessment-blueprint-overview); [self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) |
+| D4 | 4.1–4.3 | [Task map](lessons/day-01.md#after-the-assessment-blueprint-overview); [self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) |
+| D5 | 5.1–5.2 | [Task map](lessons/day-01.md#after-the-assessment-blueprint-overview); [self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) |
+
+Research: [dated source/claim checks](research/day-01-baseline-and-exam-map.md). Assessment: [official-set access and cold-attempt procedure](assessments/day-01-baseline.md), [blank diagnostic and weakest-task method](assessments/day-01-diagnostic-template.md). Verification: [recorded Day 01 review](reviews/day-01-review.md). Learner: **not started**; no result file or weakest-task result has been supplied. Public URLs are reachable; signed-in resource access and assessment behavior are unverified. Appendix orientation does not complete any per-entry appendix audit.
+
+## Day 02 assessment checkpoint
+
+The [Day 02 guide](lessons/day-02.md) and [result template](assessments/day-02-result.md) provide a three-hour timed diagnostic across D1 tasks 1.1–1.6, D2 2.1–2.5, D3 3.1–3.4, D4 4.1–4.3 and D5 5.1–5.2. This is intended assessment scope, not evidence that a form samples all 98 skills. Actual question-to-skill mappings and learner performance remain **pending**. The 98 skill rows retain their original roadmap assignments and technical teaching/assessment status.
+
+| Stage | Day 02 evidence | Limits |
+|---|---|---|
+| Research | [Dated source, subscription and access checks](research/day-02-pretest.md) | Public URLs checked; signed-in title, access, timer/count and report behavior pending. |
+| Generation | [Assessment instructions](lessons/day-02.md), [first-attempt and diagnostic template](assessments/day-02-result.md) | Full 3 h reserved for assessment; explanation review in Day 03. No new questions or technical lab. |
+| Verification | [Day 02 review](reviews/day-02-review.md) | Document/source review; no assessment execution or learner result. |
+| Learner | [Pending first-attempt record](assessments/day-02-result.md#exit-test-evidence-and-later-review-status) | Exit test pending: save first-attempt results and flag time-pressure misses. |
+
+Day 01 results remain pending. Day 21's independent mock and Day 26's separate Official Practice Exam remain reserved. This checkpoint does not complete any skill or appendix entry and does not add study time.
 
 ## Skill-to-roadmap coverage
 

@@ -2,6 +2,10 @@
 
 No new question sets or learner results have been generated.
 
+Day 01 materials are available: [official baseline access/instructions](day-01-baseline.md) and [blank diagnostic template](day-01-diagnostic-template.md). The learner creates `day-01-result.md` only when taking the assessment. These materials contain no official questions or answer keys.
+
+[Day 02 result and diagnostic template](day-02-result.md) is available with all results pending; use the [Day 02 guide](../lessons/day-02.md) for access, simulation and the separate Day 03 review. The template is not a completed assessment.
+
 Future original quizzes use `day-XX-quiz.md`; sanitized results use `day-XX-result.md`. Follow [AGENTS.md](../AGENTS.md) for skill mappings, option rationales, sources and score handling. Do not copy externally licensed questions or exam recollections into the repository.
 
 ## Reserved roadmap assessments
