@@ -1,6 +1,6 @@
 # Research and official sources
 
-The exam-scope baseline was checked on **2026-12-07** against the current English AWS documentation under `/latest/`. This is a dated retrieval, not an invented AWS guide version. [Domain 1 service and skill research](domain-01.md) was completed on 2026-12-07, with a [recorded review](../reviews/domain-01-research.md). [Domain 2 implementation and integration research](domain-02.md) was completed on 2026-12-07, with its [research review](../reviews/domain-02-research.md). [Domain 3 safety, security and governance research](domain-03.md) was completed on 2026-12-07, with its [research review](../reviews/domain-03-research.md). [Domain 4 operations and optimization research](domain-04.md) was completed on 2026-12-07, with its [research review](../reviews/domain-04-research.md). Domain 5 and the full appendix audit remain pending.
+The exam-scope baseline was checked on **2026-12-07** against the current English AWS documentation under `/latest/`. This is a dated retrieval, not an invented AWS guide version. [Domain 1 service and skill research](domain-01.md) was completed on 2026-12-07, with a [recorded review](../reviews/domain-01-research.md). [Domain 2 implementation and integration research](domain-02.md) was completed on 2026-12-07, with its [research review](../reviews/domain-02-research.md). [Domain 3 safety, security and governance research](domain-03.md) was completed on 2026-12-07, with its [research review](../reviews/domain-03-research.md). [Domain 4 operations and optimization research](domain-04.md) was completed on 2026-12-07, with its [research review](../reviews/domain-04-research.md). A [same-day source audit](../reviews/2026-12-07-research-audit.md) re-fetched all 239 cited sources, re-checked the Domain 1–4 notes against the full skill statements and recorded the resulting additions and one URL correction. Domain 5 and the full appendix audit remain pending.
 
 ## Official source register
 
@@ -21,13 +21,13 @@ See [COVERAGE-MATRIX.md](../COVERAGE-MATRIX.md) for the baseline and [initializa
 
 ## Research note convention
 
-Use `day-XX-topic.md` for daily research, or `shared-topic.md` for a fact reused across days. Each note must record its official skill/concept/service references, date, source URLs and sections, verified claims, relevant API/model/Region/version limits, unresolved questions and the artifacts that will use it. Follow [AGENTS.md](../AGENTS.md).
+Use `domain-XX.md` for domain-wide skill research, `day-XX-topic.md` for daily research, or `shared-topic.md` for a fact reused across days. Each note must record its official skill/concept/service references, date, source URLs and sections, verified claims, relevant API/model/Region/version limits, unresolved questions and the artifacts that will use it. Follow [AGENTS.md](../AGENTS.md).
 
 For service-appendix research, track each named item from the matrix individually: purpose, one relevant use case, nearest alternative and current source/access constraints. A checked category requires evidence for every entry, not just its most familiar service.
 
 ## Research backlog
 
-The areas below remain the cross-domain backlog. [Domain 1](domain-01.md), [Domain 2](domain-02.md) [Domain 3](domain-03.md) and [Domain 4 findings](domain-04.md) provide partial evidence in these areas; they do not complete daily research or establish account-specific access. Resolve selected implementation details before runnable labs.
+The areas below remain the cross-domain backlog. [Domain 1](domain-01.md), [Domain 2](domain-02.md), [Domain 3](domain-03.md) and [Domain 4 findings](domain-04.md) provide partial evidence in these areas; they do not complete daily research or establish account-specific access. Resolve selected implementation details before runnable labs.
 
 | Area | Checks needed before generating the relevant material |
 |---|---|

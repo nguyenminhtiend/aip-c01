@@ -2,7 +2,7 @@
 
 **Checked:** 2026-12-07. **Scope:** AIP-C01 Domain 1, 31% of scored content, all 6 tasks and 28 skills in the current English [official exam guide][G0] and [Domain 1 statements and examples][G1]. These are dated reads of AWS's /latest/ guide, not an invented guide version. Skill headings below are study labels; the linked guide defines the full scope.
 
-**Status:** Domain research complete with explicitly blocked execution choices below. Documentation and selected sample source were inspected; no AWS account, model invocation, deployment, paid subscription, lab or learner result was tested. The [research review](../reviews/domain-01-research.md) records document verification separately.
+**Status:** Domain research complete with explicitly blocked execution choices below. Documentation and selected sample source were inspected; no AWS account, model invocation, deployment, paid subscription, lab or learner result was tested. The [research review](../reviews/domain-01-research.md) records document verification separately. A later [same-day source audit](../reviews/2026-12-07-research-audit.md) re-fetched every cited source and added the missing items it records.
 
 This note supports the existing [28-day, 50-hour roadmap](../plan.md). It adds no required hours, daily lessons, executable labs or question sets. Exercises below are design briefs for the existing build/rehearse and comparison blocks. The TypeScript policy assistant must keep two fictional tenants separate, cite evidence, abstain when evidence is missing and expose only a read-only tool.
 
@@ -22,7 +22,7 @@ Read by task: [1.1](#task-11--requirements-and-design), [1.2](#task-12--model-se
 | Exam baseline | Current guide identifiers and weights match the matrix: 98 unique skills across 20 tasks, including 28 Domain 1 skills. Read the full examples rather than treating the matrix labels as scope. [G0][G1] |
 | Model compatibility | Use individual model cards for supported APIs, modalities, context, Regions and inference modes. A common Converse interface does not make every model feature interchangeable. Model activation, Marketplace prerequisites and additional account access are separate checks. [B2][B4] |
 | Regional resilience | Inference profiles route a particular model across Regions; application fallback to another model is a different decision. Geographic routing can leave the source Region, and global routing can leave the geography. Profiles do not support Provisioned Throughput. [B5][B6] |
-| Knowledge-base type | Fully managed retrieval uses managedSearchConfiguration, hybrid retrieval and managed reranking by default when using managed embeddings. Custom knowledge bases use vectorSearchConfiguration. Do not copy one type's settings into the other. The roadmap's Day 05 uses a custom knowledge base. [K8][K12] |
+| Knowledge-base type | Fully managed retrieval uses managedSearchConfiguration, hybrid retrieval and managed reranking by default when using managed embeddings. Custom knowledge bases use vectorSearchConfiguration. Managed knowledge bases do not support the `startsWith` and `stringContains` metadata filters. Do not copy one type's settings into the other. The roadmap's Day 05 uses a custom knowledge base. [K8][K12] |
 | Connector lifecycle | From 2026-09-30, creation of new Confluence, SharePoint, Salesforce and Web Crawler connectors on customer-managed knowledge bases is unsupported; existing connectors continue. Compare them on paper or use an eligible managed path. This does not remove the integration skill. [K6] |
 | Hybrid-search documentation conflict | The user guide lists RDS, OpenSearch Serverless and MongoDB with a filterable text field; the API reference describes OpenSearch Serverless only. Use the common documented OpenSearch Serverless path for a later live comparison. Treat other store/API/SDK combinations as requiring confirmation, rather than promising support. [K9][K16] |
 | Prompt governance | Prompt versions and variants are documented features. Human approval, release gates and regression decisions need surrounding workflow or application logic. CloudWatch stores metrics/logs; a validator must calculate pass/fail. [P1][P2][D2] |
@@ -50,11 +50,11 @@ Design from measurable business constraints, prove feasibility, and reuse compon
 
 ### 1.1.3 — Reusable components and architecture checks
 
-- **Knowledge and services:** Separate model adaptation, authenticated tenant policy, retrieval, prompt-version selection, output validation and telemetry. Apply the Lens practices for workload-specific model selection and quality/performance measurement. Use versioned CDK/CloudFormation definitions when provisioning later. [A1][A2][A3]
+- **Knowledge and services:** Separate model adaptation, authenticated tenant policy, retrieval, prompt-version selection, output validation and telemetry. Apply the Lens practices for workload-specific model selection and quality/performance measurement. Use versioned CDK/CloudFormation definitions when provisioning later. [A1][A2][A3] The guide's “AWS WA Tool Generative AI Lens” example is a workload review: the AWS Well-Architected Tool applies lenses to a defined workload, and each lens has its own questions, best practices, notes and improvement plan. The Generative AI Lens is not listed in the Tool's Lens Catalog; AWS directs reviewers to import it as a custom lens from the public Well-Architected custom-lens GitHub repository. [A5][A6]
 - **Selection and trade-offs:** A shared Bedrock adapter reduces duplicated request handling. Keep model-specific options explicit instead of hiding incompatibilities. Centralize common controls while allowing different latency or residency policies by workload.
 - **Limitations and traps:** A shared wrapper cannot create unsupported model capabilities. Passing an architecture review is distinct from proving a running workload. Infrastructure reproducibility alone does not restore the correct model, prompt and index versions.
-- **Exercise and inexpensive path:** E01 identifies each component's inputs, errors and owner; E08 adds a release manifest. Record two concrete Lens checks: justified model selection and measured quality/latency. Component contracts and a rollback diagram are sufficient for the comparison portion.
-- **Read:** [A2] and [A3], “Implementation guidance”; [B1], request/response fields; [D4], model versions and lineage.
+- **Exercise and inexpensive path:** E01 identifies each component's inputs, errors and owner; E08 adds a release manifest. Record two concrete Lens checks: justified model selection and measured quality/latency. Component contracts and a rollback diagram are sufficient for the comparison portion. Reading the lens questions in the documentation is enough; importing a custom lens into the WA Tool is optional and has not been tested here.
+- **Read:** [A2] and [A3], “Implementation guidance”; [A5], “Lens availability”; [A6], lens types; [B1], request/response fields; [D4], model versions and lineage.
 
 ## Task 1.2 — Model selection and lifecycle
 
@@ -64,7 +64,7 @@ Choose models with evidence, make supported choices configurable, plan failures 
 
 - **Knowledge and services:** Compare modality, language/domain fit, context budget, output limits, tool/streaming support, latency, price and hosting options. Bedrock model cards and workload tests answer different questions: supported capability versus achieved quality. [B2][A2]
 - **Selection and trade-offs:** Start with models that meet mandatory residency and API requirements, then choose the least costly candidate meeting the quality/latency target. A smaller model can reduce spend; a larger one may improve difficult reasoning but still needs evidence. [A2]
-- **Limitations and traps:** Context capacity includes instructions, retrieved material, conversation and generated output according to the selected model's rules. Model support does not imply account access. Check lifecycle before adopting a sample's model ID; migration is not automatic at retirement. [B2][B4][B7]
+- **Limitations and traps:** Context capacity includes instructions, retrieved material, conversation and generated output according to the selected model's rules. Model support does not imply account access. Check lifecycle before adopting a sample's model ID; migration is not automatic at retirement. For models launched on or after 2026-09-07, the model card can show an “EOL no sooner than” date and a 6-month or 45-day Legacy period. Once Legacy begins, new customers cannot adopt the model, existing customers may lose access after 15 days of inactivity, and new Provisioned Throughput or fine-tuning jobs cannot be created. Older models follow the separate legacy lifecycle page. [B2][B4][B7]
 - **Exercise and inexpensive path:** E01 produces a two-model capability and measurement table. Offline, reject candidates against documented constraints without making calls; mark performance cells unmeasured.
 - **Read:** [B2], selected model's “Supported APIs,” “Features” and “Regional availability”; [B7], lifecycle states; [A2], ground-truth testing.
 
@@ -86,11 +86,11 @@ Choose models with evidence, make supported choices configurable, plan failures 
 
 ### 1.2.4 — Customized-model release and retirement
 
-- **Knowledge and services:** Track base model, low-rank adaptation (LoRA: a small set of additional learned weights), adapter compatibility, serving image, evaluation and release versions. SageMaker Model Registry catalogs versioned model packages and approval status. SageMaker deployment guardrails support controlled endpoint updates and rollback. [D4][D5][D8]
+- **Knowledge and services:** Track base model, low-rank adaptation (LoRA: a small set of additional learned weights), adapter compatibility, serving image, evaluation and release versions. SageMaker Model Registry catalogs versioned model packages and approval status. SageMaker deployment guardrails support controlled endpoint updates and rollback. [D4][D5][D8] For the guide's automated deployment pipelines: with SageMaker-provided project templates, changing a model version to Approved initiates CI/CD deployment. Changing an Approved version to Rejected redeploys the latest version that remains Approved. Projects provide templates for CodeBuild/CodePipeline or third-party CI/CD; templates using CodeCommit have been unsupported since 2024-09-09. [D9][D10]
 - **Selection and trade-offs:** Consider an adapted model for specialized behavior after simpler prompt/RAG approaches have been evaluated. Multi-adapter serving can share a base model, reducing duplication while introducing adapter-routing and compatibility management. Merge or load adapters only as supported by the selected serving stack. [D8]
-- **Limitations and traps:** A registered/approved package is not proof that traffic was deployed successfully. Deployment guardrails apply to real-time and asynchronous endpoints; check feature exclusions. Fine-tuning is not a substitute for continuously refreshed policy evidence. Training a model is outside this exercise. [D5][A2]
+- **Limitations and traps:** A registered/approved package is not proof that traffic was deployed successfully. Without a project template or your own event-driven pipeline, changing approval status deploys nothing. Deployment guardrails apply to real-time and asynchronous endpoints; check feature exclusions. Fine-tuning is not a substitute for continuously refreshed policy evidence. Training a model is outside this exercise. [D5][D9][A2]
 - **Exercise and inexpensive path:** E08 traces registration → approval → canary → quality/error alarm → rollback → retirement, preserving model/prompt compatibility. A paper release is allowed on Day 12; no GPU endpoint or training job is needed.
-- **Read:** [D4], registry workflow; [D5], endpoint types, traffic shifting and exclusions; [D8], “Multi-LoRA Serving.”
+- **Read:** [D4], registry workflow; [D9], approval-status transitions and CI/CD actions; [D10], project templates; [D5], endpoint types, traffic shifting and exclusions; [D8], “Multi-LoRA Serving.”
 
 ## Task 1.3 — Input validation and processing
 
@@ -186,11 +186,11 @@ Diagnose whether evidence was absent, poorly ranked or lost during generation be
 
 ### 1.5.2 — Embedding model and dimensions
 
-- **Knowledge and services:** Choose embeddings for language, domain, modality and measured retrieval. Titan Text Embeddings V2, amazon.titan-embed-text-v2:0, accepts up to 8,192 tokens or 50,000 characters and offers 1,024 default, 512 or 256 dimensions. Similarity search is performed by the vector store. [K13]
-- **Selection and trade-offs:** Smaller vectors reduce storage/search work but may reduce retrieval quality. Measure on exact codes and paraphrases rather than assuming dimensions determine quality. Lambda can orchestrate bounded batches of individual calls; that is distinct from a supported service batch-inference job.
+- **Knowledge and services:** Choose embeddings for language, domain, modality and measured retrieval. Titan Text Embeddings V2, amazon.titan-embed-text-v2:0, accepts up to 8,192 tokens or 50,000 characters and offers 1,024 default, 512 or 256 dimensions. Similarity search is performed by the vector store. [K13] To evaluate “Amazon Bedrock embedding models,” compare more than Titan V2. The current Knowledge Bases list also includes Titan Embeddings G1 - Text (1,536 floating-point dimensions); Cohere Embed English and Multilingual v3 (1,024 dimensions, floating-point or binary); and Titan Multimodal Embeddings G1, Cohere Embed v3 Multimodal and Nova Multimodal Embeddings (1,024 dimensions). Titan V2 also offers binary vectors. Regional support varies by model. [K19]
+- **Selection and trade-offs:** Smaller vectors reduce storage/search work but may reduce retrieval quality. Binary vectors reduce storage further, but the model must support them and Knowledge Bases currently stores them only in OpenSearch Serverless or OpenSearch Managed clusters; managed clusters need engine 2.16 or later. A multilingual model fits mixed-language policies; a multimodal model fits image or visual retrieval. Measure on exact codes and paraphrases rather than assuming dimensions determine quality. Lambda can orchestrate bounded batches of individual calls; that is distinct from a supported service batch-inference job. [K19][K2]
 - **Limitations and traps:** Use matching document/query embedding configurations; changing models can require a new compatible index and re-embedding. Titan embeddings do not accept generation controls such as topP. Its multilingual/cross-language behavior needs workload evaluation, and embedding quotas are expressed in requests per minute. [K13][K2]
 - **Exercise and inexpensive path:** E04 records embedding model/dimensions with every result and outlines retry/checkpoint behavior for a batch. Use a small fixed corpus for paid comparison; a local design exercise cannot claim equivalent Titan vectors or measured quality.
-- **Read:** [K13], V2 limits/languages/inference types; [K2], vector field compatibility.
+- **Read:** [K13], V2 limits/languages/inference types; [K19], “Supported models for vector embeddings” and vector types; [K2], vector field compatibility.
 
 ### 1.5.3 — Deploy and configure vector search
 
@@ -248,7 +248,7 @@ Treat instructions, context, versions, validation and workflow as distinct parts
 
 - **Knowledge and services:** Distinguish editable draft, saved version, experiment variant and deployed reference. Combine Prompt Management with a versioned S3/source repository, approval workflow and release manifest. CloudTrail records supported API activity; configured invocation/application logs provide different evidence. [P1][P2][P7][P8]
 - **Selection and trade-offs:** Managed prompt versions simplify reuse; a repository/S3 workflow fits code-reviewed templates but needs its own release controls. Use a pinned prompt version for reproducibility and an auditable configuration change for promotion/rollback.
-- **Limitations and traps:** A saved version is not evidence of human approval. CloudTrail is not a full prompt/output archive. Check event classification and selectors: retrieval/flow and other runtime operations can require explicitly enabled data events. Invocation logging is disabled by default and endpoint-dependent. [P7][P8]
+- **Limitations and traps:** A saved version is not evidence of human approval. CloudTrail is not a full prompt/output archive. Check event classification and selectors: retrieval/flow and other runtime operations can require explicitly enabled data events. To track runtime use of a managed prompt, record `RenderPrompt` data events for the `AWS::Bedrock::Prompt` resource type. Guardrail evaluations during model invocation appear as `ApplyGuardrail` data events for `AWS::Bedrock::Guardrail`. Data events incur charges. Invocation logging is disabled by default and endpoint-dependent. [P7][P8]
 - **Exercise and inexpensive path:** E06 records prompt hash/version, model/config, reviewer decision and rollback reference; a local manifest and simulated audit rows suffice for design. Keep sensitive prompts out of committed logs.
 - **Read:** [P2], draft/version behavior; [P8], management/data events; [P7], supported endpoints/destinations and configuration.
 
@@ -327,6 +327,8 @@ All entries below were retrieved and relevant content read on **2026-12-07**. So
 | [A2 — GENPERF02-BP03][A2] | Ground-truth model tests, supported customization decisions and documented selection. | 1.1.1–1.1.3, 1.2.1, 1.2.4 |
 | [A3 — GENPERF01-BP02][A3] | Quality and runtime measures, implementation guidance. | 1.1.2–1.1.3, 1.6.4–1.6.5 |
 | [A4 — Tenant-aware retrieval architecture][A4] | Tenant instruction versus authorization; server-built filters. Blog supports architecture, not exam scope. | 1.1.1, 1.4.2, 1.6.1 |
+| [A5 — Generative AI Lens][A5] | “Lens availability”: import the lens into the WA Tool as a custom lens from the public GitHub repository. | 1.1.3 |
+| [A6 — WA Tool lenses][A6] | Lens Catalog versus custom lenses; per-lens questions, best practices, notes and improvement plan. | 1.1.3 |
 
 ### Models, resilience and deployment
 
@@ -337,7 +339,7 @@ All entries below were retrieved and relevant content read on **2026-12-07**. So
 | [B4 — Model access][B4] | Default access, activation/Marketplace prerequisites and separate account-level access. | 1.1.2, 1.2.1 |
 | [B5 — Cross-Region inference][B5] | Geographic/global comparison; profile scope and Provisioned Throughput exclusion. | 1.1.1, 1.2.3 |
 | [B6 — Geographic profiles][B6] | Processing locations, IAM and SCP requirements. | 1.2.3 |
-| [B7 — Model lifecycle][B7] | Active/Legacy/EOL and customization constraints. | 1.2.1, 1.2.4 |
+| [B7 — Model lifecycle][B7] | Active/Legacy/EOL for models launched on or after 2026-09-07; EOL-no-sooner-than date, 6-month/45-day Legacy periods, 15-day inactivity access loss and customization/Provisioned Throughput limits. | 1.2.1, 1.2.4 |
 | [B8 — Scaling and throughput][B8] | Quotas, retries/backoff and throttling investigation. | 1.2.3, 1.5.2 |
 | [B9 — Pricing][B9] | Selected model and feature's billing units; reprice before execution. | All paid exercise options |
 | [D1 — AppConfig][D1] | AI configuration management, validators, rollout/rollback. | 1.2.2 |
@@ -346,6 +348,8 @@ All entries below were retrieved and relevant content read on **2026-12-07**. So
 | [D4 — Model Registry][D4] | Version groups, metadata, lineage, approval and deployment workflow. | 1.1.3, 1.2.4 |
 | [D5 — Deployment guardrails][D5] | Real-time/async scope, blue/green and rolling updates, alarms/exclusions. | 1.2.4 |
 | [D8 — Model optimization][D8] | Multi-LoRA Serving and supported serving-stack considerations. | 1.2.4 |
+| [D9 — Model approval status][D9] | Approval-status transitions and the CI/CD action each triggers with SageMaker-provided project templates. | 1.2.4 |
+| [D10 — SageMaker Projects][D10] | MLOps/CI/CD templates using CodeBuild/CodePipeline or third-party tools; CodeCommit templates unsupported since 2024-09-09. | 1.2.4 |
 | [T1 — JavaScript v3 examples][T1] | Converse, streaming and native Bedrock Runtime examples. SDK version family verified; exact package release deferred. | 1.1.2, 1.3.3 |
 
 ### Input processing
@@ -382,6 +386,7 @@ All entries below were retrieved and relevant content read on **2026-12-07**. So
 | [K16 — Vector-search API type][K16] | Search configuration values and narrower hybrid-support description. | 1.5.4 |
 | [K17 — Query-transformation API type][K17] | QUERY_DECOMPOSITION enum. | 1.5.5 |
 | [K18 — Aurora integration][K18] | PostgreSQL/pgvector, Data API, Secrets Manager and table/index prerequisites. | 1.4.1, 1.5.3 |
+| [K19 — Supported KB models][K19] | Embedding models, Regions, vector types and dimensions. | 1.5.2 |
 | [V1 — OpenSearch ML connectors][V1], [V7 — Connector creation][V7] | Bedrock/SageMaker integration, IAM and plugin configuration. Older example model IDs require lifecycle checks. | 1.4.1 |
 | [V2 — OpenSearch k-NN][V2] | Vector mapping/search and memory/monitoring considerations. | 1.4.3, 1.5.3–1.5.4 |
 | [V3 — Sharding][V3] | Partition sizing, overhead and reindexing considerations for managed domains. | 1.4.3 |
@@ -400,7 +405,7 @@ All entries below were retrieved and relevant content read on **2026-12-07**. So
 | [P5 — Bedrock Flows][P5] | Test, immutable version, alias and invocation workflow. | 1.6.6 |
 | [P6 — Flow nodes][P6] | Condition evaluation, prompt nodes and Lambda input/output contracts. | 1.6.6 |
 | [P7 — Invocation logging][P7] | Disabled default, supported bedrock-runtime operations/destinations; bedrock-mantle excluded. | 1.6.3 |
-| [P8 — CloudTrail][P8] | API activity, event classification and explicit data-event selectors. | 1.6.3 |
+| [P8 — CloudTrail][P8] | API activity, event classification and explicit data-event selectors, including `RenderPrompt` (`AWS::Bedrock::Prompt`) and `ApplyGuardrail` (`AWS::Bedrock::Guardrail`). | 1.6.3 |
 | [P9 — Client-side tools][P9] | Application executes tool-use requests and returns results; model-specific support. | 1.5.6 |
 | [P10 — RAG metrics][P10] | Retrieval relevance/coverage versus answer correctness/faithfulness/citation metrics. | 1.6.4 |
 | [P11 — Prompt design][P11] | Clear instructions, examples and response structure. | 1.3.4, 1.6.1, 1.6.5 |
@@ -409,7 +414,7 @@ All entries below were retrieved and relevant content read on **2026-12-07**. So
 
 ## Appendix context and remaining gaps
 
-The [technology appendix][GC] and [service appendix][GS] were read separately from the 28 skills. This note researches the Domain 1 subset: RAG/vector stores, prompts, model/API integration, evaluation, resilience, configuration, release control and their supporting services. Every relevant example in the Domain 1 skill statements is addressed above, including the easily missed Data Wrangler, OpenSearch neural integration, DynamoDB beside a vector store, LoRA, MCP, Comprehend intent classification and prompt approval/regression examples.
+The [technology appendix][GC] and [service appendix][GS] were read separately from the 28 skills. This note researches the Domain 1 subset: RAG/vector stores, prompts, model/API integration, evaluation, resilience, configuration, release control and their supporting services. Every relevant example in the Domain 1 skill statements is addressed above, including the easily missed WA Tool Generative AI Lens review, non-Titan Bedrock embedding models, approval-triggered deployment pipelines, Data Wrangler, OpenSearch neural integration, DynamoDB beside a vector store, LoRA, MCP, Comprehend intent classification and prompt approval/regression examples.
 
 It does **not** complete all 20 appendix concepts or all 106 named services/features. The matrix retains the broader service-category backlog; do not mark a whole category researched because Bedrock or one database was examined. The existing Day 14/25 sweep still applies.
 
@@ -430,6 +435,8 @@ It does **not** complete all 20 appendix concepts or all 106 named services/feat
 [A2]: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genperf02-bp03.html
 [A3]: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genperf01-bp02.html
 [A4]: https://aws.amazon.com/blogs/machine-learning/customize-answers-per-tenant-in-amazon-bedrock-managed-knowledge-base/
+[A5]: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/generative-ai-lens.html
+[A6]: https://docs.aws.amazon.com/wellarchitected/latest/userguide/lenses.html
 [B1]: https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html
 [B2]: https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html
 [B4]: https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html
@@ -444,6 +451,8 @@ It does **not** complete all 20 appendix concepts or all 106 named services/feat
 [D4]: https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html
 [D5]: https://docs.aws.amazon.com/sagemaker/latest/dg/deployment-guardrails.html
 [D8]: https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-inference-architecture-and-best-practices-on-aws/model-optimization.html
+[D9]: https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry-approve.html
+[D10]: https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-projects-whatis.html
 [I1]: https://docs.aws.amazon.com/glue/latest/dg/glue-data-quality.html
 [I2]: https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html
 [I3]: https://docs.aws.amazon.com/sagemaker/latest/dg/processing-job.html
@@ -469,6 +478,7 @@ It does **not** complete all 20 appendix concepts or all 106 named services/feat
 [K16]: https://docs.aws.amazon.com/bedrock/latest/APIReference/API_agent-runtime_KnowledgeBaseVectorSearchConfiguration.html
 [K17]: https://docs.aws.amazon.com/bedrock/latest/APIReference/API_agent-runtime_QueryTransformationConfiguration.html
 [K18]: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.VectorDB.html
+[K19]: https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-supported.html
 [V1]: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ml-amazon-connector.html
 [V2]: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/knn.html
 [V3]: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/bp-sharding.html

@@ -1,6 +1,6 @@
 # AIP-C01 progress
 
-**Initialized: 2026-12-07.** Repository scope is established. Domain 1, Domain 2 and Domain 3 research were completed on 2026-12-07; daily teaching material and learner work have not started. [plan.md](plan.md) remains the authoritative 28-day / 50-hour roadmap.
+**Initialized: 2026-12-07.** Repository scope is established. Domain 1–4 research was completed on 2026-12-07 and re-checked by a [same-day source audit](reviews/2026-12-07-research-audit.md); daily teaching material and learner work have not started. [plan.md](plan.md) remains the authoritative 28-day / 50-hour roadmap.
 
 ## Initialization
 
