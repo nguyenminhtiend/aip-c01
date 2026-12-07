@@ -1,0 +1,7 @@
+# Reviews and verification
+
+Use this directory for coverage audits, factual checks, lab execution records and unresolved findings. The [initialization review](initialization.md) covers repository setup only.
+
+For later reviews, use `day-XX-review.md` or `YYYY-MM-DD-topic.md`. Record scope and reviewed files, source dates, checks or commands, actual results, limitations and findings. Label each finding as a blocker, qualified risk or acceptable choice; record the correction and confirming evidence when it closes.
+
+Follow [AGENTS.md](../AGENTS.md). A draft, a documentation review and a successful executed lab are different evidence. Verification does not establish learner mastery. Link the review from the relevant [coverage entry](../COVERAGE-MATRIX.md) and [progress row](../PROGRESS.md).
