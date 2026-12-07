@@ -1,6 +1,6 @@
 # Research and official sources
 
-The exam-scope baseline was checked on **2026-12-07** against the current English AWS documentation under `/latest/`. This is a dated retrieval, not an invented AWS guide version. [Domain 1 service and skill research](domain-01.md) was completed on 2026-12-07, with a [recorded review](../reviews/domain-01-research.md). [Domain 2 implementation and integration research](domain-02.md) was completed on 2026-12-07, with its [research review](../reviews/domain-02-research.md). Domains 3–5 and the full appendix audit remain pending.
+The exam-scope baseline was checked on **2026-12-07** against the current English AWS documentation under `/latest/`. This is a dated retrieval, not an invented AWS guide version. [Domain 1 service and skill research](domain-01.md) was completed on 2026-12-07, with a [recorded review](../reviews/domain-01-research.md). [Domain 2 implementation and integration research](domain-02.md) was completed on 2026-12-07, with its [research review](../reviews/domain-02-research.md). [Domain 3 safety, security and governance research](domain-03.md) was completed on 2026-12-07, with its [research review](../reviews/domain-03-research.md). Domains 4–5 and the full appendix audit remain pending.
 
 ## Official source register
 
@@ -9,7 +9,7 @@ The exam-scope baseline was checked on **2026-12-07** against the current Englis
 | OFF-ROOT | [Exam guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html) | Domain weights, exam structure and target-job scope. | Scope checked 2026-12-07 |
 | OFF-D1 | [Domain 1](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain1.html) | 6 tasks / 28 skill IDs; [detailed findings](domain-01.md). | Research and document review completed 2026-12-07; execution unverified |
 | OFF-D2 | [Domain 2](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain2.html) | 5 tasks / 25 skill IDs; [detailed findings](domain-02.md). | Research and document review completed 2026-12-07; execution unverified |
-| OFF-D3 | [Domain 3](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain3.html) | 4 tasks / 15 skill IDs. | Scope checked 2026-12-07 |
+| OFF-D3 | [Domain 3](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain3.html) | 4 tasks / 15 skill IDs; [detailed findings](domain-03.md). | Research and document review completed 2026-12-07; execution unverified |
 | OFF-D4 | [Domain 4](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain4.html) | 3 tasks / 16 skill IDs. | Scope checked 2026-12-07 |
 | OFF-D5 | [Domain 5](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain5.html) | 2 tasks / 14 skill IDs. | Scope checked 2026-12-07 |
 | OFF-CONCEPTS | [Technology and concept appendix](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-technologies-concepts.html) | 20 listed concepts; mapped separately from skills. | Scope checked 2026-12-07 |
@@ -27,7 +27,7 @@ For service-appendix research, track each named item from the matrix individuall
 
 ## Research backlog
 
-The areas below remain the cross-domain backlog. [Domain 1](domain-01.md) and [Domain 2 findings](domain-02.md) provide partial evidence in these areas; they do not complete daily research or establish account-specific access. Resolve selected implementation details before runnable labs.
+The areas below remain the cross-domain backlog. [Domain 1](domain-01.md), [Domain 2](domain-02.md) and [Domain 3 findings](domain-03.md) provide partial evidence in these areas; they do not complete daily research or establish account-specific access. Resolve selected implementation details before runnable labs.
 
 | Area | Checks needed before generating the relevant material |
 |---|---|

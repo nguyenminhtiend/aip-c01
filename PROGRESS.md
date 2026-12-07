@@ -1,6 +1,6 @@
 # AIP-C01 progress
 
-**Initialized: 2026-12-07.** Repository scope is established. Domain 1 and Domain 2 research were completed on 2026-12-07; daily teaching material and learner work have not started. [plan.md](plan.md) remains the authoritative 28-day / 50-hour roadmap.
+**Initialized: 2026-12-07.** Repository scope is established. Domain 1, Domain 2 and Domain 3 research were completed on 2026-12-07; daily teaching material and learner work have not started. [plan.md](plan.md) remains the authoritative 28-day / 50-hour roadmap.
 
 ## Initialization
 
@@ -21,7 +21,7 @@
 
 **Research** checks the day's skill statements/examples and current implementation facts. **Generation** creates the requested day-appropriate lesson, exercise, assessment guidance or review sheet. **Verification** reviews that material and records any necessary execution. **Learner** records the learner's exit-test result. Never infer one state from another. The exam-scope research completed during initialization does not complete daily research. Domain research can contribute to several days without completing each day's other domains, prerequisites or implementation checks.
 
-Current daily totals: research **0/28** done (**18/28 in progress** with Domain 1 and/or Domain 2 contributions); generation **0/28** done; verification **0/28** done; learner **0/28** done. No detailed lessons or executable labs exist.
+Current daily totals: research **0/28** done (**19/28 in progress** with Domain 1, Domain 2 and/or Domain 3 contributions); generation **0/28** done; verification **0/28** done; learner **0/28** done. No detailed lessons or executable labs exist.
 
 ## Domain research tracker
 
@@ -29,7 +29,8 @@ Current daily totals: research **0/28** done (**18/28 in progress** with Domain 
 |---|---|---|---|---|---|
 | D1 | Done: 28/28 skills | Done: research note only | Done: source and document review | Not started | [Findings](research/domain-01.md), [review](reviews/domain-01-research.md); no lab execution. Region/model/store/package choices and access remain blocked before a runnable lab. |
 | D2 | Done: 25/25 skills | Done: research note only | Done: source and document review | Not started | [Findings](research/domain-02.md), [review](reviews/domain-02-research.md); no lab execution. Runtime/protocol/model/Region/mode choices and account access remain blocked before runnable labs. |
-| D3–D5 | Not started | Not started | Not started | Not started | Exam-scope baseline only. |
+| D3 | Done: 15/15 skills | Done: research note only | Done: source and document review | Not started | [Findings](research/domain-03.md), [review](reviews/domain-03-research.md); no lab execution. Selected versions/model/Region/guardrail configuration, retention eligibility and account access remain blocked before runnable labs. |
+| D4–D5 | Not started | Not started | Not started | Not started | Exam-scope baseline only. |
 
 The generated research note is not daily lesson generation. The domain review checks research coverage and evidence, not a working assistant or a passed exit test. Appendix research remains partial.
 
@@ -40,23 +41,23 @@ The generated research note is not daily lesson generation. The domain review ch
 | 01 | [Baseline and exam map](plan.md#day-01--baseline-and-exam-map-1-h) | 1 | Not started | Not started | Not started | Not started | Await requested day work. |
 | 02 | [Official Pretest](plan.md#day-02--official-pretest-3-h) | 3 | Not started | Not started | Not started | Not started | Await requested day work. |
 | 03 | [Requirements and model APIs](plan.md#day-03--requirements-and-model-apis-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
-| 04 | [Validate and ingest source data](plan.md#day-04--validate-and-ingest-source-data-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
+| 04 | [Validate and ingest source data](plan.md#day-04--validate-and-ingest-source-data-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
 | 05 | [Build the knowledge base](plan.md#day-05--build-the-knowledge-base-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md); finish day-specific research and checks before generation. |
 | 06 | [Diagnose retrieval quality](plan.md#day-06--diagnose-retrieval-quality-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md); finish day-specific research and checks before generation. |
 | 07 | [Version and test prompts](plan.md#day-07--version-and-test-prompts-1-h) | 1 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
-| 08 | [Tool use and agent choices](plan.md#day-08--tool-use-and-agent-choices-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
+| 08 | [Tool use and agent choices](plan.md#day-08--tool-use-and-agent-choices-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
 | 09 | [Run an agent](plan.md#day-09--run-an-agent-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
 | 10 | [Orchestrate with Step Functions](plan.md#day-10--orchestrate-with-step-functions-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
 | 11 | [Choose inference and deployment](plan.md#day-11--choose-inference-and-deployment-15-h) | 1.5 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
 | 12 | [Customize, release and roll back](plan.md#day-12--customize-release-and-roll-back-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
 | 13 | [Enterprise APIs and events](plan.md#day-13--enterprise-apis-and-events-15-h) | 1.5 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
 | 14 | [Integration and service sweep](plan.md#day-14--integration-and-service-sweep-1-h) | 1 | In progress | Not started | Not started | Not started | [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
-| 15 | [Tenant access and privacy](plan.md#day-15--tenant-access-and-privacy-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
-| 16 | [Safety, governance and fairness](plan.md#day-16--safety-governance-and-fairness-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md); finish day-specific research and checks before generation. |
-| 17 | [Evaluate retrieval, answers and tools](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | 2 | Not started | Not started | Not started | Not started | Await requested day work. |
+| 15 | [Tenant access and privacy](plan.md#day-15--tenant-access-and-privacy-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
+| 16 | [Safety, governance and fairness](plan.md#day-16--safety-governance-and-fairness-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
+| 17 | [Evaluate retrieval, answers and tools](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | 2 | In progress | Not started | Not started | Not started | [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
 | 18 | [Cost, latency and quotas](plan.md#day-18--cost-latency-and-quotas-15-h) | 1.5 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
-| 19 | [Observability and fault isolation](plan.md#day-19--observability-and-fault-isolation-15-h) | 1.5 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md) and [Domain 2 source research](research/domain-02.md); finish day-specific research and checks before generation. |
-| 20 | [Regression and release decisions](plan.md#day-20--regression-and-release-decisions-1-h) | 1 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md); finish day-specific research and checks before generation. |
+| 19 | [Observability and fault isolation](plan.md#day-19--observability-and-fault-isolation-15-h) | 1.5 | In progress | Not started | Not started | Not started | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
+| 20 | [Regression and release decisions](plan.md#day-20--regression-and-release-decisions-1-h) | 1 | In progress | Not started | Not started | Not started | [Domain 1 source research](research/domain-01.md) and [Domain 3 source research](research/domain-03.md); finish day-specific research and checks before generation. |
 | 21 | [Independent full mock](plan.md#day-21--independent-full-mock-3-h) | 3 | Not started | Not started | Not started | Not started | Await requested day work. |
 | 22 | [Review every miss and correct guess](plan.md#day-22--review-every-miss-and-correct-guess-2-h) | 2 | Not started | Not started | Not started | Not started | Await requested day work. |
 | 23 | [Repair the highest-priority gap](plan.md#day-23--repair-the-highest-priority-gap-15-h) | 1.5 | Not started | Not started | Not started | Not started | Await requested day work. |
@@ -76,8 +77,8 @@ The generated research note is not daily lesson generation. The domain review ch
 
 ## Coverage and assessment tracking
 
-- Skill research: **53/98** source-researched (all Domain 1 and Domain 2 skills), with [Domain 1](reviews/domain-01-research.md) and [Domain 2](reviews/domain-02-research.md) research reviews. Teaching/lab/assessment verification remains **0/98**. All day mappings are preserved; research is not mastery.
-- Appendix evidence: [Domain 1](research/domain-01.md#appendix-context-and-remaining-gaps) and [Domain 2 context](research/domain-02.md#appendix-context-and-remaining-gaps) cover relevant concepts/services, but **0/20 concepts** and **0/106 named service/feature entries** have a separately completed appendix audit. Keep broader per-entry use cases/comparisons and category completion pending.
+- Skill research: **68/98** source-researched (all Domain 1–3 skills), with [Domain 1](reviews/domain-01-research.md), [Domain 2](reviews/domain-02-research.md) and [Domain 3](reviews/domain-03-research.md) research reviews. Teaching/lab/assessment verification remains **0/98**. All day mappings are preserved; research is not mastery.
+- Appendix evidence: [Domain 1](research/domain-01.md#appendix-context-and-remaining-gaps), [Domain 2](research/domain-02.md#appendix-context-and-remaining-gaps) and [Domain 3 context](research/domain-03.md#appendix-context-and-remaining-gaps) cover relevant concepts/services, but **0/20 concepts** and **0/106 named service/feature entries** have a separately completed appendix audit. Keep broader per-entry use cases/comparisons and category completion pending.
 - Day 01 question set and Day 02 pretest: not taken. Reserve sets and confirm access as the roadmap requires.
 - Day 21 independent mock and Day 26 official practice exam: not taken; keep these sets untouched by daily drills. See [assessment conventions](assessments/README.md).
 - Days 23-24 repair topics: intentionally unselected until actual error evidence exists. The plan already assigns some comparison skills to Day 24.
@@ -89,8 +90,8 @@ The generated research note is not daily lesson generation. The domain review ch
 |---|---|---|
 | Account, model/Region and lab environment access | Unverified | Confirm selected services, permissions, quotas and versions before execution. |
 | Skill Builder and independent assessment availability | Unverified | Confirm enrollment, language, timing, score format and set reservations; use roadmap fallbacks if needed. |
-| Current product behavior and lifecycle notes | In progress | [Domain 1](research/domain-01.md) and [Domain 2](research/domain-02.md) researched, including lifecycle, MCP/SDK versions, streaming and deployment constraints; Domains 3–5 and selected execution checks remain pending. |
-| Detailed curriculum generation | Deferred by current scope | Domain 1 and Domain 2 research notes produced; daily lessons, executable labs and question sets await a later request. |
+| Current product behavior and lifecycle notes | In progress | [Domain 1](research/domain-01.md), [Domain 2](research/domain-02.md) and [Domain 3](research/domain-03.md) researched, including lifecycle, MCP/SDK versions, safety/privacy, governance and streaming constraints; Domains 4–5 and selected execution checks remain pending. |
+| Detailed curriculum generation | Deferred by current scope | Domain 1–3 research notes produced; daily lessons, executable labs and question sets await a later request. |
 
 ## Update procedure
 

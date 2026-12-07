@@ -4,7 +4,7 @@
 
 This matrix preserves the study-day assignments in [plan.md](plan.md). Skill IDs are official; task titles and focus labels below are brief study aids. Read the linked full AWS statements, including their examples, before treating a skill as addressed. Some mapped days provide prerequisites or review rather than the main explanation.
 
-**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). Teaching, executable labs, assessments and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
+**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). Teaching, executable labs, assessments and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
 
 ## Domain baseline
 
@@ -161,17 +161,19 @@ Research checked 2026-12-07: 5 tasks / 25 skills. Skill links record knowledge, 
 
 ### D3 — AI Safety, Security, and Governance
 
+Research checked 2026-12-07: 4 tasks / 15 skills. Skill links record technical knowledge, services, selection criteria, limitations, verified sources and proposed exercises. This is source/document verification; cloud execution and daily exit tests remain unverified.
+
 #### 3.1 — Apply safety controls
 
 [Official skill statements and examples](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain3.html#ai-professional-01-task-3-1)
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 3.1.1 | Input moderation | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
-| 3.1.2 | Output safety checks | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
-| 3.1.3 | Grounding and accuracy checks | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | Pending |
-| 3.1.4 | Layered safety controls | [15](plan.md#day-15--tenant-access-and-privacy-2-h), [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
-| 3.1.5 | Adversarial-input detection | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
+| 3.1.1 | Input moderation | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#311--input-moderation); teaching/assessment pending |
+| 3.1.2 | Output safety checks | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#312--output-safety-and-deterministic-result-paths); teaching/assessment pending |
+| 3.1.3 | Grounding and accuracy checks | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | [Research](research/domain-03.md#313--grounding-accuracy-and-structure); teaching/assessment pending |
+| 3.1.4 | Layered safety controls | [15](plan.md#day-15--tenant-access-and-privacy-2-h), [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#314--independent-controls-at-each-boundary); teaching/assessment pending |
+| 3.1.5 | Adversarial-input detection | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#315--adversarial-input-detection); teaching/assessment pending |
 
 #### 3.2 — Protect data
 
@@ -179,9 +181,9 @@ Research checked 2026-12-07: 5 tasks / 25 skills. Skill links record knowledge, 
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 3.2.1 | Private connectivity and authorization | [15](plan.md#day-15--tenant-access-and-privacy-2-h) | Pending |
-| 3.2.2 | Privacy and data retention | [15](plan.md#day-15--tenant-access-and-privacy-2-h) | Pending |
-| 3.2.3 | Masking and anonymization | [15](plan.md#day-15--tenant-access-and-privacy-2-h) | Pending |
+| 3.2.1 | Private connectivity and authorization | [15](plan.md#day-15--tenant-access-and-privacy-2-h) | [Research](research/domain-03.md#321--private-connectivity-and-tenant-authorization); teaching/assessment pending |
+| 3.2.2 | Privacy and data retention | [15](plan.md#day-15--tenant-access-and-privacy-2-h) | [Research](research/domain-03.md#322--sensitive-data-discovery-retention-and-privacy); teaching/assessment pending |
+| 3.2.3 | Masking and anonymization | [15](plan.md#day-15--tenant-access-and-privacy-2-h) | [Research](research/domain-03.md#323--masking-pseudonymization-and-useful-answers); teaching/assessment pending |
 
 #### 3.3 — Govern models and evidence
 
@@ -189,10 +191,10 @@ Research checked 2026-12-07: 5 tasks / 25 skills. Skill links record knowledge, 
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 3.3.1 | Model documentation and lineage | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
-| 3.3.2 | Source attribution and audit | [04](plan.md#day-04--validate-and-ingest-source-data-2-h), [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
-| 3.3.3 | Organizational oversight | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
-| 3.3.4 | Continuous governance and redaction | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
+| 3.3.1 | Model documentation and lineage | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#331--model-documentation-and-data-lineage); teaching/assessment pending |
+| 3.3.2 | Source attribution and audit | [04](plan.md#day-04--validate-and-ingest-source-data-2-h), [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#332--source-attribution-and-audit-events); teaching/assessment pending |
+| 3.3.3 | Organizational oversight | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-03.md#333--organizational-oversight-and-release-decisions); teaching/assessment pending |
+| 3.3.4 | Continuous governance and redaction | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-03.md#334--continuous-monitoring-redaction-and-remediation); teaching/assessment pending |
 
 #### 3.4 — Evaluate responsible AI
 
@@ -200,9 +202,9 @@ Research checked 2026-12-07: 5 tasks / 25 skills. Skill links record knowledge, 
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 3.4.1 | Explanations and uncertainty evidence | [08](plan.md#day-08--tool-use-and-agent-choices-2-h), [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
-| 3.4.2 | Fairness evaluation | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | Pending |
-| 3.4.3 | Policy enforcement and ownership | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
+| 3.4.1 | Explanations and uncertainty evidence | [08](plan.md#day-08--tool-use-and-agent-choices-2-h), [16](plan.md#day-16--safety-governance-and-fairness-2-h) | [Research](research/domain-03.md#341--explanations-and-uncertainty-evidence); teaching/assessment pending |
+| 3.4.2 | Fairness evaluation | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | [Research](research/domain-03.md#342--fairness-evaluation-and-controlled-comparisons); teaching/assessment pending |
+| 3.4.3 | Policy enforcement and ownership | [16](plan.md#day-16--safety-governance-and-fairness-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-03.md#343--policy-enforcement-and-accountable-exceptions); teaching/assessment pending |
 
 ### D4 — Operational Efficiency and Optimization for GenAI Applications
 
@@ -304,7 +306,7 @@ Research checked 2026-12-07: 5 tasks / 25 skills. Skill links record knowledge, 
 
 [Official service list](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/aip-01-in-scope-services.html). The baseline contains **106 named services/features in 13 categories**. Names below follow the exam guide, including its feature entries and older product names; they are not claims about present account availability. The list is broader than the services explicitly named by the 98 skills.
 
-[Domain 1 research](research/domain-01.md#appendix-context-and-remaining-gaps) provides partial service/concept context; it does not complete any whole appendix category. Counts below track fully audited categories. The existing Day 14 scan and Day 25 sweep apply to every category. Earlier days introduce selected services. For each named entry, retain a use case, nearest alternative and dated official source in research before marking its category verified. A deployment is required only where the roadmap calls for one. Missing knowledge goes into the existing repair blocks or a recorded extension decision.
+[Domain 1](research/domain-01.md#appendix-context-and-remaining-gaps), [Domain 2](research/domain-02.md#appendix-context-and-remaining-gaps) and [Domain 3 research](research/domain-03.md#appendix-context-and-remaining-gaps) provide partial service/concept context; this does not complete any whole appendix category. Counts below track fully audited categories. The existing Day 14 scan and Day 25 sweep apply to every category. Earlier days introduce selected services. For each named entry, retain a use case, nearest alternative and dated official source in research before marking its category verified. A deployment is required only where the roadmap calls for one. Missing knowledge goes into the existing repair blocks or a recorded extension decision.
 
 | Category | Official names in this baseline | Entries | Roadmap sweep days | Evidence |
 |---|---|---:|---|---|
