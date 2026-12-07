@@ -1,0 +1,37 @@
+# Domain 4 research review
+
+**Date:** 2026-12-07. **Scope:** [Domain 4 research](../research/domain-04.md), its coverage/progress links and the research index. This is a source/document review, not an executed AWS lab, benchmark or learner assessment.
+
+The current English exam guide, all full Domain 4 statements/examples and the technology/service appendices were inspected. Current product/API sections, Well-Architected Generative AI Lens guidance, official OpenSearch documentation and pinned AWS sample source support the findings. The research records exact URLs, checked date, recommended sections, covered IDs, claims, constraints and unresolved implementation choices.
+
+## Verification record
+
+| Check | Actual result |
+|---|---|
+| Domain 4 scope | Pass: three task summaries and 16 unique skill headings match the current guide, with task counts 4/6/6. Each skill contains knowledge/services, selection/trade-offs, limitations/traps, exercise/low-cost path and recommended reading. Manual comparison checked all official examples, including custom hybrid scoring, fingerprints, precomputation, scaling, business/tool/agent telemetry, index operations and golden-dataset/output/action tracing. |
+| Matrix integrity | Pass: all five current domain pages match the matrix's 98 unique skills and 20 tasks. Weights remain 31/26/20/12/11 and total 100%. Official D4 task anchors exist in the retrieved HTML. |
+| Edit boundaries | Pass: all skill labels/day assignments and the 82 non-D4 evidence rows are unchanged. All 16 D4 evidence cells link to their real research sections. The source index no longer describes D4 as pending. |
+| Sources and samples | Pass: 71 defined/used source URLs comprise 65 official scope/product/API/architecture/tool/pricing pages and six immutable AWS sample paths. Content and final destinations were checked; generic-page redirects were replaced before citation. AWS samples were inspected at commit `f76e6fb8fa28e69249bf3c9e27bf6aab9fe42bdc`. No sample was installed, executed or deployed. |
+| Factual distinctions | Reviewed: billable usage versus quota reservations/burndown; runtime versus Mantle; model versus Region routing; on-demand/batch/model units/Reserved tier; prefix versus answer versus edge caching; first-token versus total time; retrieval versus answer quality; native metrics versus evaluated/custom outcomes; API audit versus interaction logs. API field names are tied to the specific Converse contract. |
+| Links and Markdown | Pass: local links/anchors across all five changed/new files resolve, source references are defined/used, table column counts match, final newlines exist and trailing whitespace is absent. The audit includes new untracked documents, not only `git diff`. |
+| Roadmap preservation | Pass: `plan.md` is byte-identical to the pre-edit snapshot. All 28 days, 50 hours, weekly allocations, assessment reservations and exit tests are therefore preserved. |
+| Appendix limits | Pass: the existing appendix tracking is unchanged. Relevant concepts/services are contextualized separately; no concept/service category is newly marked audited. Domain 5 and the complete per-entry appendix audit remain pending. |
+| Progress separation | Pass: research is 84/98 skills across Domains 1–4. Daily research remains 19 in progress / 0 done. All 28 daily generation, verification and learner stages remain not started. Lessons/labs/assessments still contain only their READMEs. |
+| Exit-test path | Reviewed: Day 18 needs a measured burst and steady-load improvement; hypothetical arithmetic cannot prove either. Day 19 needs symptom, first signal, repair and confirming evidence; a synthetic trace cannot establish deployed monitoring or a successful repair. Prior authorization/retrieval/tool artifacts are prerequisites; dense 1.5-hour blocks remain a qualified risk before day-specific generation. No questions were generated, so answer-rationale review is not applicable. |
+
+Verification commands: `python3 /tmp/aip-c01-domain4-research/fetch.py` retrieved the primary source batch; `supplement.py` and targeted fetches added selected architecture/operation sections and corrected URLs. The GitHub connector retrieved the immutable sample source. `python3 /tmp/aip-c01-domain4-research/audit.py` compared the downloaded guide, source manifest, pre-edit snapshots, skill/day mappings, document links/anchors, Markdown and progress counts. The final audit, `git diff --check` and `git diff --exit-code -- plan.md` passed. These are document checks, not AWS execution tests.
+
+## Findings and resolutions
+
+- **Execution blocker — selected environment/access:** Exact runtime/SDK/serving versions, model/Region/endpoint/mode/tier, KB/store/embedding/cache configurations, permissions, quotas and costs must be recorded before runnable labs. This does not block completed source research or permitted paper comparisons.
+- **Qualified risk — conflicting support statements:** The KB query guide names more hybrid-search stores than the vector-search API reference. Latency-preview Nova Pro Region prose differs from its profile table. The general Provisioned Throughput customization statement has specific documented on-demand exceptions. Both sides are retained with dates; selected support must be verified before execution.
+- **Qualified risk — arithmetic and sample drift:** The token-burndown page describes 5,250 as higher than 9,000 in one example; the note uses independently checked formulas/arithmetic. The caching README's Sonnet 4.6 threshold differs from current docs, and a second-call hit is not guaranteed. Benchmark samples use older models/timing assumptions; cost reporting includes static rates and simulated-log options. None supplies real project results.
+- **Qualified risk — measurement and isolation:** Native operational metrics do not establish hallucination rate or business success. Quota estimates do not capture every admission reservation, aggregate latency math is not a per-request distribution, and traces show observable actions rather than guaranteed internal reasoning. Any optimization still needs tenant isolation, citations, abstention and held-out quality evidence.
+- **Qualified risk — cost/privacy:** Invocation logging excludes Mantle and can retain sensitive payloads in separate stores. Billing anomaly alerts are delayed and are not spending caps. Paid cache/vector/hosting/telemetry/reporting dependencies require their own cost/cleanup inventory; a parent-resource or stack deletion is not assumed to remove everything.
+- **Acceptable choice — bounded research scope:** Seven proposed exercise briefs reuse existing roadmap blocks and offer local/paper alternatives. No daily lessons, executable labs, new question sets, cloud resources, subscriptions or capacity purchases were created.
+
+## Environment and evidence limits
+
+Workspace: `/Users/messi/Projects/Others/aip-c01`. Source snapshots, manifests, sample extracts, pre-edit snapshots and audit scripts/results are temporary working evidence under `/tmp/aip-c01-domain4-research/`; they are not AWS outputs and are not required curriculum files. No account entitlement, tokenizer/model response, live cache hit, latency/throughput/cost measurement, deployed authorization, alert/audit delivery, remediation or cloud cleanup was executed.
+
+Preserved `plan.md` SHA-256: `8674f798c789294630defa5f37cf289aaf0337016480d706c0260b870117567b`.

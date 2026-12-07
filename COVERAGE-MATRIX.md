@@ -4,7 +4,7 @@
 
 This matrix preserves the study-day assignments in [plan.md](plan.md). Skill IDs are official; task titles and focus labels below are brief study aids. Read the linked full AWS statements, including their examples, before treating a skill as addressed. Some mapped days provide prerequisites or review rather than the main explanation.
 
-**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). Teaching, executable labs, assessments and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
+**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). **Domain 4 research is available for all 16 skills** in [research/domain-04.md](research/domain-04.md), with its [research review](reviews/domain-04-research.md). Teaching, executable labs, assessments and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
 
 ## Domain baseline
 
@@ -208,16 +208,18 @@ Research checked 2026-12-07: 4 tasks / 15 skills. Skill links record technical k
 
 ### D4 — Operational Efficiency and Optimization for GenAI Applications
 
+Research checked 2026-12-07: 3 tasks / 16 skills. Skill links record knowledge, services, selection criteria, limitations, verified sources and proposed exercises. Source/document review is recorded; benchmarks, cloud execution and daily exit tests remain unverified.
+
 #### 4.1 — Manage cost and capacity
 
 [Official skill statements and examples](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain4.html#ai-professional-01-task-4-1)
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 4.1.1 | Token use and context reduction | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
-| 4.1.2 | Cost-aware model selection | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
-| 4.1.3 | Batching and capacity utilization | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
-| 4.1.4 | Caching and invalidation | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
+| 4.1.1 | Token use and context reduction | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#411--token-use-and-context-reduction); teaching/assessment pending |
+| 4.1.2 | Cost-aware model selection | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#412--cost-aware-model-selection); teaching/assessment pending |
+| 4.1.3 | Batching and capacity utilization | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#413--batching-and-capacity-utilization); teaching/assessment pending |
+| 4.1.4 | Caching and invalidation | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#414--caching-and-invalidation); teaching/assessment pending |
 
 #### 4.2 — Tune performance
 
@@ -225,12 +227,12 @@ Research checked 2026-12-07: 4 tasks / 15 skills. Skill links record technical k
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 4.2.1 | Latency and responsiveness | [03](plan.md#day-03--requirements-and-model-apis-2-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
-| 4.2.2 | Retrieval speed and relevance | [06](plan.md#day-06--diagnose-retrieval-quality-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
-| 4.2.3 | Concurrency and token throughput | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
-| 4.2.4 | Sampling-parameter comparisons | [03](plan.md#day-03--requirements-and-model-apis-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
-| 4.2.5 | Token capacity and headroom | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | Pending |
-| 4.2.6 | End-to-end performance profiling | [18](plan.md#day-18--cost-latency-and-quotas-15-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
+| 4.2.1 | Latency and responsiveness | [03](plan.md#day-03--requirements-and-model-apis-2-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#421--latency-and-responsiveness); teaching/assessment pending |
+| 4.2.2 | Retrieval speed and relevance | [06](plan.md#day-06--diagnose-retrieval-quality-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#422--retrieval-speed-and-relevance); teaching/assessment pending |
+| 4.2.3 | Concurrency and token throughput | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#423--concurrency-and-token-throughput); teaching/assessment pending |
+| 4.2.4 | Sampling-parameter comparisons | [03](plan.md#day-03--requirements-and-model-apis-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-04.md#424--model-parameter-comparisons); teaching/assessment pending |
+| 4.2.5 | Token capacity and headroom | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#425--token-capacity-and-headroom); teaching/assessment pending |
+| 4.2.6 | End-to-end performance profiling | [18](plan.md#day-18--cost-latency-and-quotas-15-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#426--end-to-end-performance-profiling); teaching/assessment pending |
 
 #### 4.3 — Observe the system
 
@@ -238,12 +240,12 @@ Research checked 2026-12-07: 4 tasks / 15 skills. Skill links record technical k
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 4.3.1 | Application and business observability | [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
-| 4.3.2 | Quality and cost monitoring | [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
-| 4.3.3 | Dashboards and forensic evidence | [19](plan.md#day-19--observability-and-fault-isolation-15-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
-| 4.3.4 | Tool and coordination metrics | [09](plan.md#day-09--run-an-agent-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
-| 4.3.5 | Vector-store health and freshness | [05](plan.md#day-05--build-the-knowledge-base-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
-| 4.3.6 | GenAI regression investigation | [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
+| 4.3.1 | Application and business observability | [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#431--application-and-business-observability); teaching/assessment pending |
+| 4.3.2 | Quality and cost monitoring | [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#432--quality-token-and-cost-monitoring); teaching/assessment pending |
+| 4.3.3 | Dashboards and forensic evidence | [19](plan.md#day-19--observability-and-fault-isolation-15-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-04.md#433--dashboards-and-forensic-evidence); teaching/assessment pending |
+| 4.3.4 | Tool and coordination metrics | [09](plan.md#day-09--run-an-agent-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#434--tool-and-coordination-metrics); teaching/assessment pending |
+| 4.3.5 | Vector-store health and freshness | [05](plan.md#day-05--build-the-knowledge-base-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#435--vector-store-health-and-freshness); teaching/assessment pending |
+| 4.3.6 | GenAI regression investigation | [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#436--genai-regression-investigation); teaching/assessment pending |
 
 ### D5 — Testing, Validation, and Troubleshooting
 
