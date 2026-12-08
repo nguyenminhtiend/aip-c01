@@ -4,7 +4,9 @@
 
 - [Day 02 — Official Pretest](day-02.md): access, timed sitting, pacing, result capture and Day 03 analysis handoff. This is assessment guidance; learner results remain pending.
 
-Other daily lessons have not been generated.
+- [Day 03 — Requirements and model APIs](day-03.md): 120-minute revision session with pretest review, a two-model TypeScript experiment, request comparisons and ten original questions. Local checks are recorded; live AWS measurements and learner completion remain pending.
+
+Days 04–28 have not been generated.
 
 When requested, use `day-XX.md` and follow the lesson requirements in [AGENTS.md](../AGENTS.md). Keep the title, time allowance and exit test aligned with [plan.md](../plan.md), and use the official IDs mapped in [COVERAGE-MATRIX.md](../COVERAGE-MATRIX.md).
 

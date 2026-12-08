@@ -1,6 +1,6 @@
 # Assessments
 
-No new question sets or learner results have been generated.
+[Day 03 original drill](day-03-quiz.md) contains ten model/API scenarios, with separate questions and explained answers. No learner results have been supplied.
 
 Day 01 materials are available: [official baseline access/instructions](day-01-baseline.md) and [blank diagnostic template](day-01-diagnostic-template.md). The learner creates `day-01-result.md` only when taking the assessment. These materials contain no official questions or answer keys.
 

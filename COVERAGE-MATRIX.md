@@ -4,7 +4,7 @@
 
 This matrix preserves the study-day assignments in [plan.md](plan.md). Skill IDs are official; task titles and focus labels below are brief study aids. Read the linked full AWS statements, including their examples, before treating a skill as addressed. Some mapped days provide prerequisites or review rather than the main explanation.
 
-**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). **Domain 4 research is available for all 16 skills** in [research/domain-04.md](research/domain-04.md), with its [research review](reviews/domain-04-research.md). [Day 01 orientation and baseline instructions](#day-01-orientation-and-diagnostic) are generated and document-reviewed. Technical teaching, executable labs, assessment results and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
+**Domain 1 research is available for all 28 skills** in [research/domain-01.md](research/domain-01.md), with a [recorded research review](reviews/domain-01-research.md). **Domain 2 research is available for all 25 skills** in [research/domain-02.md](research/domain-02.md), with its [research review](reviews/domain-02-research.md). **Domain 3 research is available for all 15 skills** in [research/domain-03.md](research/domain-03.md), with its [research review](reviews/domain-03-research.md). **Domain 4 research is available for all 16 skills** in [research/domain-04.md](research/domain-04.md), with its [research review](reviews/domain-04-research.md). [Day 01 orientation and baseline instructions](#day-01-orientation-and-diagnostic) are generated and document-reviewed. [Day 03 teaching, executable lab source and original drill](lessons/day-03.md) are generated with [source/document and local-code verification](reviews/day-03-review.md). Live model measurements, assessment results and learner evidence remain pending. A planned day or researched skill is not a verified lesson or learner mastery; track those separate states in [PROGRESS.md](PROGRESS.md).
 
 ## Domain baseline
 
@@ -21,7 +21,7 @@ Weights apply to scored exam content, not guaranteed question counts or prescrib
 
 ## Day 01 orientation and diagnostic
 
-The [Day 01 lesson](lessons/day-01.md) maps all five domains and 20 tasks within the unchanged one-hour baseline activity. Its [task self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) lists each task and its official skill range. These are orientation/diagnostic links, not additional skill-to-day assignments or implementation/mastery evidence; the 98 skill rows below retain their original mappings and pending technical teaching/assessment status.
+The [Day 01 lesson](lessons/day-01.md) maps all five domains and 20 tasks within the unchanged one-hour baseline activity. Its [task self-check](assessments/day-01-diagnostic-template.md#task-self-assessment) lists each task and its official skill range. These are orientation/diagnostic links, not additional skill-to-day assignments or implementation/mastery evidence; the 98 skill rows below retain their original mappings and identify technical evidence separately.
 
 | Domain | Tasks oriented and self-assessed | Evidence |
 |---|---|---|
@@ -35,7 +35,7 @@ Research: [dated source/claim checks](research/day-01-baseline-and-exam-map.md).
 
 ## Day 02 assessment checkpoint
 
-The [Day 02 guide](lessons/day-02.md) and [result template](assessments/day-02-result.md) provide a three-hour timed diagnostic across D1 tasks 1.1–1.6, D2 2.1–2.5, D3 3.1–3.4, D4 4.1–4.3 and D5 5.1–5.2. This is intended assessment scope, not evidence that a form samples all 98 skills. Actual question-to-skill mappings and learner performance remain **pending**. The 98 skill rows retain their original roadmap assignments and technical teaching/assessment status.
+The [Day 02 guide](lessons/day-02.md) and [result template](assessments/day-02-result.md) provide a three-hour timed diagnostic across D1 tasks 1.1–1.6, D2 2.1–2.5, D3 3.1–3.4, D4 4.1–4.3 and D5 5.1–5.2. This is intended assessment scope, not evidence that a form samples all 98 skills. Actual question-to-skill mappings and learner performance remain **pending**. The 98 skill rows retain their original roadmap assignments; later technical evidence is tracked separately.
 
 | Stage | Day 02 evidence | Limits |
 |---|---|---|
@@ -45,6 +45,12 @@ The [Day 02 guide](lessons/day-02.md) and [result template](assessments/day-02-r
 | Learner | [Pending first-attempt record](assessments/day-02-result.md#exit-test-evidence-and-later-review-status) | Exit test pending: save first-attempt results and flag time-pressure misses. |
 
 Day 01 results remain pending. Day 21's independent mock and Day 26's separate Official Practice Exam remain reserved. This checkpoint does not complete any skill or appendix entry and does not add study time.
+
+## Day 03 technical evidence
+
+The [120-minute lesson](lessons/day-03.md) covers all ten mapped skills across D1/D2/D4/D5 with [dated claims and limits](research/day-03-model-apis.md), a [TypeScript adapter/paired experiment](labs/day-03-model-apis/README.md), [ten original questions and option rationales](assessments/day-03-quiz.md), and [recorded source/document/local checks](reviews/day-03-review.md). Generation and local verification are complete; the AWS benchmark is **unexecuted**, pretest review inputs remain pending, and learner completion is **not started**.
+
+Coverage is explicitly partial where later mapped days own depth: enterprise/queued/browser integration on Day 13, deployment on Days 11/12, optimization on Day 18, and a controlled parameter change on Day 20. The local subject fixture is not production authentication. Appendix context below does not complete a category audit. No skill/day assignment, domain weight, reserved assessment or roadmap exit test has changed.
 
 ## Skill-to-roadmap coverage
 
@@ -58,9 +64,9 @@ Research checked 2026-12-07: 6 tasks / 28 skills. Links below identify skill-spe
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 1.1.1 | Requirements and architecture | [03](plan.md#day-03--requirements-and-model-apis-2-h), [11](plan.md#day-11--choose-inference-and-deployment-15-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Research](research/domain-01.md#111--requirements-and-architecture); teaching/assessment pending |
-| 1.1.2 | Proof-of-concept validation | [03](plan.md#day-03--requirements-and-model-apis-2-h) | [Research](research/domain-01.md#112--proof-of-concept); teaching/assessment pending |
-| 1.1.3 | Reusable components and architecture checks | [03](plan.md#day-03--requirements-and-model-apis-2-h), [12](plan.md#day-12--customize-release-and-roll-back-2-h) | [Research](research/domain-01.md#113--reusable-components-and-architecture-checks); teaching/assessment pending |
+| 1.1.1 | Requirements and architecture | [03](plan.md#day-03--requirements-and-model-apis-2-h), [11](plan.md#day-11--choose-inference-and-deployment-15-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Research](research/domain-01.md#111--requirements-and-architecture); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
+| 1.1.2 | Proof-of-concept validation | [03](plan.md#day-03--requirements-and-model-apis-2-h) | [Research](research/domain-01.md#112--proof-of-concept); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
+| 1.1.3 | Reusable components and architecture checks | [03](plan.md#day-03--requirements-and-model-apis-2-h), [12](plan.md#day-12--customize-release-and-roll-back-2-h) | [Research](research/domain-01.md#113--reusable-components-and-architecture-checks); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 
 #### 1.2 — Choose and manage models
 
@@ -68,7 +74,7 @@ Research checked 2026-12-07: 6 tasks / 28 skills. Links below identify skill-spe
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 1.2.1 | Model capability selection | [03](plan.md#day-03--requirements-and-model-apis-2-h) | [Research](research/domain-01.md#121--model-capabilities-and-limitations); teaching/assessment pending |
+| 1.2.1 | Model capability selection | [03](plan.md#day-03--requirements-and-model-apis-2-h) | [Research](research/domain-01.md#121--model-capabilities-and-limitations); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 | 1.2.2 | Configurable provider switching | [13](plan.md#day-13--enterprise-apis-and-events-15-h), [24](plan.md#day-24--repair-the-next-gap-15-h) | [Research](research/domain-01.md#122--configuration-driven-provider-switching); teaching/assessment pending |
 | 1.2.3 | Resilience and regional fallback | [10](plan.md#day-10--orchestrate-with-step-functions-2-h), [11](plan.md#day-11--choose-inference-and-deployment-15-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h), [24](plan.md#day-24--repair-the-next-gap-15-h) | [Research](research/domain-01.md#123--resilience-and-regional-fallback); teaching/assessment pending |
 | 1.2.4 | Customized-model deployment lifecycle | [12](plan.md#day-12--customize-release-and-roll-back-2-h) | [Research](research/domain-01.md#124--customized-model-release-and-retirement); teaching/assessment pending |
@@ -81,7 +87,7 @@ Research checked 2026-12-07: 6 tasks / 28 skills. Links below identify skill-spe
 |---|---|---|---|
 | 1.3.1 | Input quality validation | [04](plan.md#day-04--validate-and-ingest-source-data-2-h) | [Research](research/domain-01.md#131--input-quality-validation); teaching/assessment pending |
 | 1.3.2 | Multimodal processing paths | [04](plan.md#day-04--validate-and-ingest-source-data-2-h) | [Research](research/domain-01.md#132--text-images-audio-and-tables); teaching/assessment pending |
-| 1.3.3 | Model-specific input formatting | [03](plan.md#day-03--requirements-and-model-apis-2-h), [04](plan.md#day-04--validate-and-ingest-source-data-2-h) | [Research](research/domain-01.md#133--model-specific-inference-inputs); teaching/assessment pending |
+| 1.3.3 | Model-specific input formatting | [03](plan.md#day-03--requirements-and-model-apis-2-h), [04](plan.md#day-04--validate-and-ingest-source-data-2-h) | [Research](research/domain-01.md#133--model-specific-inference-inputs); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 | 1.3.4 | Input normalization and enrichment | [04](plan.md#day-04--validate-and-ingest-source-data-2-h) | [Research](research/domain-01.md#134--normalize-and-enrich-source-input); teaching/assessment pending |
 
 #### 1.4 — Design and maintain a vector store
@@ -168,8 +174,8 @@ Research checked 2026-12-07: 5 tasks / 25 skills. Skill links record knowledge, 
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 2.4.1 | Synchronous and queued calls | [03](plan.md#day-03--requirements-and-model-apis-2-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Research](research/domain-02.md#241--synchronous-requests-and-queued-jobs); teaching/assessment pending |
-| 2.4.2 | Streaming response delivery | [03](plan.md#day-03--requirements-and-model-apis-2-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Research](research/domain-02.md#242--streaming-delivery); teaching/assessment pending |
+| 2.4.1 | Synchronous and queued calls | [03](plan.md#day-03--requirements-and-model-apis-2-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Research](research/domain-02.md#241--synchronous-requests-and-queued-jobs); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
+| 2.4.2 | Streaming response delivery | [03](plan.md#day-03--requirements-and-model-apis-2-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Research](research/domain-02.md#242--streaming-delivery); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 | 2.4.3 | Rate limits and recovery | [13](plan.md#day-13--enterprise-apis-and-events-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-02.md#243--rate-limits-and-recovery); teaching/assessment pending |
 | 2.4.4 | Model routing decisions | [10](plan.md#day-10--orchestrate-with-step-functions-2-h), [11](plan.md#day-11--choose-inference-and-deployment-15-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h), [24](plan.md#day-24--repair-the-next-gap-15-h) | [Research](research/domain-02.md#244--model-routing-decisions); teaching/assessment pending |
 
@@ -254,10 +260,10 @@ Research checked 2026-12-07: 3 tasks / 16 skills. Skill links record knowledge, 
 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
-| 4.2.1 | Latency and responsiveness | [03](plan.md#day-03--requirements-and-model-apis-2-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#421--latency-and-responsiveness); teaching/assessment pending |
+| 4.2.1 | Latency and responsiveness | [03](plan.md#day-03--requirements-and-model-apis-2-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#421--latency-and-responsiveness); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 | 4.2.2 | Retrieval speed and relevance | [06](plan.md#day-06--diagnose-retrieval-quality-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#422--retrieval-speed-and-relevance); teaching/assessment pending |
 | 4.2.3 | Concurrency and token throughput | [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#423--concurrency-and-token-throughput); teaching/assessment pending |
-| 4.2.4 | Sampling-parameter comparisons | [03](plan.md#day-03--requirements-and-model-apis-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-04.md#424--model-parameter-comparisons); teaching/assessment pending |
+| 4.2.4 | Sampling-parameter comparisons | [03](plan.md#day-03--requirements-and-model-apis-2-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | [Research](research/domain-04.md#424--model-parameter-comparisons); [Day 03 claims](research/day-03-model-apis.md#dated-claim-register); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 | 4.2.5 | Token capacity and headroom | [11](plan.md#day-11--choose-inference-and-deployment-15-h), [18](plan.md#day-18--cost-latency-and-quotas-15-h) | [Research](research/domain-04.md#425--token-capacity-and-headroom); teaching/assessment pending |
 | 4.2.6 | End-to-end performance profiling | [18](plan.md#day-18--cost-latency-and-quotas-15-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#426--end-to-end-performance-profiling); teaching/assessment pending |
 
@@ -275,6 +281,8 @@ Research checked 2026-12-07: 3 tasks / 16 skills. Skill links record knowledge, 
 | 4.3.6 | GenAI regression investigation | [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Research](research/domain-04.md#436--genai-regression-investigation); teaching/assessment pending |
 
 ### D5 — Testing, Validation, and Troubleshooting
+
+[Day 03 research](research/day-03-model-apis.md) provides selected implementation evidence for 5.2.2, with local failure-handling checks. The remaining 13 D5 skills still await detailed implementation research; no live troubleshooting or learner mastery is established.
 
 #### 5.1 — Evaluate the application
 
@@ -299,7 +307,7 @@ Research checked 2026-12-07: 3 tasks / 16 skills. Skill links record knowledge, 
 | Skill ID | Focus (study aid) | Roadmap days | Evidence |
 |---|---|---|---|
 | 5.2.1 | Overflow and truncation diagnostics | [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
-| 5.2.2 | API and tool mismatches | [03](plan.md#day-03--requirements-and-model-apis-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
+| 5.2.2 | API and tool mismatches | [03](plan.md#day-03--requirements-and-model-apis-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | [Day 03 research](research/day-03-model-apis.md#scope-and-completeness); [lesson](lessons/day-03.md), [lab](labs/day-03-model-apis/README.md), [drill](assessments/day-03-quiz.md), [local/document review](reviews/day-03-review.md); daily depth only, live/learner evidence pending |
 | 5.2.3 | Prompt failure reproduction | [07](plan.md#day-07--version-and-test-prompts-1-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
 | 5.2.4 | Retrieval and embedding repairs | [05](plan.md#day-05--build-the-knowledge-base-2-h), [06](plan.md#day-06--diagnose-retrieval-quality-2-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h) | Pending |
 | 5.2.5 | Prompt maintenance and observability | [07](plan.md#day-07--version-and-test-prompts-1-h), [19](plan.md#day-19--observability-and-fault-isolation-15-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
@@ -313,7 +321,7 @@ Research checked 2026-12-07: 3 tasks / 16 skills. Skill links record knowledge, 
 | C01 | Retrieval-augmented answers | [05](plan.md#day-05--build-the-knowledge-base-2-h), [06](plan.md#day-06--diagnose-retrieval-quality-2-h), [17](plan.md#day-17--evaluate-retrieval-answers-and-tools-2-h) | Pending |
 | C02 | Embeddings and vector stores | [05](plan.md#day-05--build-the-knowledge-base-2-h), [06](plan.md#day-06--diagnose-retrieval-quality-2-h) | Pending |
 | C03 | Prompt design and control | [07](plan.md#day-07--version-and-test-prompts-1-h), [20](plan.md#day-20--regression-and-release-decisions-1-h) | Pending |
-| C04 | Model integration | [03](plan.md#day-03--requirements-and-model-apis-2-h), [11](plan.md#day-11--choose-inference-and-deployment-15-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | Pending |
+| C04 | Model integration | [03](plan.md#day-03--requirements-and-model-apis-2-h), [11](plan.md#day-11--choose-inference-and-deployment-15-h), [13](plan.md#day-13--enterprise-apis-and-events-15-h) | [Day 03 API context](research/day-03-model-apis.md#appendix-context); partial, deployment/enterprise depth pending |
 | C05 | Agent systems | [08](plan.md#day-08--tool-use-and-agent-choices-2-h), [09](plan.md#day-09--run-an-agent-2-h), [14](plan.md#day-14--integration-and-service-sweep-1-h) | Pending |
 | C06 | Responsible AI | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
 | C07 | Moderation and safe content | [16](plan.md#day-16--safety-governance-and-fairness-2-h) | Pending |
@@ -345,9 +353,9 @@ Research checked 2026-12-07: 3 tasks / 16 skills. Skill links record knowledge, 
 | Containers | Amazon ECR; Amazon ECS; Amazon EKS; AWS Fargate | 4 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/4) |
 | Customer Engagement | Amazon Connect | 1 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/1) |
 | Database | Amazon Aurora; Amazon DocumentDB; Amazon DynamoDB; Amazon DynamoDB Streams; Amazon ElastiCache; Amazon Neptune; Amazon RDS | 7 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/7) |
-| Developer Tools | AWS Amplify; AWS CDK; AWS CLI; AWS CloudFormation; AWS CodeArtifact; AWS CodeBuild; AWS CodeDeploy; AWS CodePipeline; Kiro; AWS Tools and SDKs; AWS X-Ray | 11 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/11) |
-| Machine Learning | Amazon Augmented AI; Amazon Bedrock; Amazon Bedrock AgentCore; Amazon Bedrock Knowledge Bases; Amazon Bedrock Prompt Management; Amazon Bedrock Prompt Flows; Amazon Comprehend; Amazon Kendra; Amazon Lex; Amazon Q Business; Amazon Q Business Apps; Amazon Q Developer; Amazon Quick; Amazon Rekognition; Amazon SageMaker AI; Amazon SageMaker Clarify; Amazon SageMaker Data Wrangler; Amazon SageMaker Ground Truth; Amazon SageMaker JumpStart; Amazon SageMaker Model Monitor; Amazon SageMaker Model Registry; Amazon SageMaker Neo; Amazon SageMaker Processing; Amazon SageMaker Unified Studio; Amazon Textract; Amazon Titan; Amazon Transcribe | 27 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/27) |
-| Management and Governance | AWS Auto Scaling; AWS Chatbot; AWS CloudTrail; Amazon CloudWatch; Amazon CloudWatch Logs; Amazon CloudWatch Synthetics; AWS Cost Anomaly Detection; AWS Cost Explorer; Amazon Managed Grafana; AWS Service Catalog; AWS Systems Manager; AWS Well-Architected Tool | 12 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/12) |
+| Developer Tools | AWS Amplify; AWS CDK; AWS CLI; AWS CloudFormation; AWS CodeArtifact; AWS CodeBuild; AWS CodeDeploy; AWS CodePipeline; Kiro; AWS Tools and SDKs; AWS X-Ray | 11 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/11); [Day 03 SDK context](research/day-03-model-apis.md#appendix-context) |
+| Machine Learning | Amazon Augmented AI; Amazon Bedrock; Amazon Bedrock AgentCore; Amazon Bedrock Knowledge Bases; Amazon Bedrock Prompt Management; Amazon Bedrock Prompt Flows; Amazon Comprehend; Amazon Kendra; Amazon Lex; Amazon Q Business; Amazon Q Business Apps; Amazon Q Developer; Amazon Quick; Amazon Rekognition; Amazon SageMaker AI; Amazon SageMaker Clarify; Amazon SageMaker Data Wrangler; Amazon SageMaker Ground Truth; Amazon SageMaker JumpStart; Amazon SageMaker Model Monitor; Amazon SageMaker Model Registry; Amazon SageMaker Neo; Amazon SageMaker Processing; Amazon SageMaker Unified Studio; Amazon Textract; Amazon Titan; Amazon Transcribe | 27 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/27); [Day 03 Bedrock/SageMaker context](research/day-03-model-apis.md#appendix-context) |
+| Management and Governance | AWS Auto Scaling; AWS Chatbot; AWS CloudTrail; Amazon CloudWatch; Amazon CloudWatch Logs; Amazon CloudWatch Synthetics; AWS Cost Anomaly Detection; AWS Cost Explorer; Amazon Managed Grafana; AWS Service Catalog; AWS Systems Manager; AWS Well-Architected Tool | 12 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/12); [Day 03 Well-Architected context](research/day-03-model-apis.md#appendix-context) |
 | Migration and Transfer | AWS DataSync; AWS Transfer Family | 2 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/2) |
 | Networking and Content Delivery | Amazon API Gateway; AWS AppSync; Amazon CloudFront; Elastic Load Balancing (ELB); AWS Global Accelerator; AWS PrivateLink; Amazon Route 53; Amazon VPC | 8 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/8) |
 | Security, Identity, and Compliance | Amazon Cognito; AWS Encryption SDK; IAM; IAM Access Analyzer; IAM Identity Center; AWS KMS; Amazon Macie; AWS Secrets Manager; AWS WAF | 9 | [14](plan.md#day-14--integration-and-service-sweep-1-h), [25](plan.md#day-25--sweep-the-full-blueprint-1-h) | Pending (0/9) |

@@ -2,6 +2,8 @@
 
 Use this directory for coverage audits, factual checks, lab execution records and unresolved findings. The [initialization review](initialization.md) covers repository setup only.
 
+The [Day 03 review](day-03-review.md) records current-source, lesson, question, local TypeScript/test and tracking checks. It distinguishes offline synthetic execution from the unexecuted AWS benchmark and pending learner exit test.
+
 The [Day 02 review](day-02-review.md) records assessment-guide checks and account-verification limits; it does not establish a completed pretest or learner mastery.
 
 The [Day 01 review](day-01-review.md) records exam-source, task-map, diagnostic-method and document checks; signed-in baseline access and learner completion remain unverified.

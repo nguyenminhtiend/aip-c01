@@ -1,6 +1,6 @@
 # Labs
 
-No executable labs or cloud resources have been created.
+- [Day 03 — Model APIs](day-03-model-apis/README.md): reusable TypeScript Converse/ConverseStream adapter, two-tenant fictional fixtures, paired benchmark, local failure tests and a private report template. Source/type checks and offline tests are recorded in the [Day 03 review](../reviews/day-03-review.md); AWS calls, measurements and cloud cleanup are unexecuted. No cloud resources have been provisioned.
 
 When requested, use `day-XX-topic/README.md` with code and fictional fixtures beside it. Follow [AGENTS.md](../AGENTS.md) for prerequisites, versions, permissions, setup, commands, expected observations, failure cases, cost and cleanup.
 
