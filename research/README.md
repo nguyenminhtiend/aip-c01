@@ -23,6 +23,8 @@ See [COVERAGE-MATRIX.md](../COVERAGE-MATRIX.md) for the baseline and [initializa
 
 ## Research note convention
 
+[Day 04 source-ingestion research](day-04-source-ingestion.md), checked 2026-12-11, covers seven skills across Domains 1–3, the typed S3 metadata handoff and current connector and extraction constraints. The source-document lab ran locally.
+
 [Day 03 model/API research](day-03-model-apis.md), checked 2026-12-07, covers all ten mapped skills across D1/D2/D4/D5, selected models/Region/SDK, request contracts, streaming, dated regional rates and integration diagnosis. It contributes source research for D5 skill 5.2.2; the remaining D5 implementation research and full appendix audit remain pending. Account access and live model measurements are unverified.
 
 [Day 02 assessment research](day-02-pretest.md), checked 2026-12-07, records official links, subscription requirements, fallback constraints and diagnostic methods. Public-source research is complete with enrolled access, count/timing, feedback and results explicitly pending. It does not complete technical skill or appendix research.
